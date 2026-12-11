@@ -114,8 +114,8 @@ for (const name of names) {
     ),
   );
 
-  if (modelName.test(text)) {
-    errors.push(`${name}: names a model, move it to BASE.md`);
+  if (name !== 'beast-mode' && modelName.test(text)) {
+    errors.push(`${name}: names a model, move it to beast-mode`);
   }
 
   if (!existsSync(yamlPath)) {
@@ -135,7 +135,7 @@ for (const name of names) {
 
   if (modelName.test(yamlText)) {
     errors.push(
-      `${name}: agents/openai.yaml names a model, move it to BASE.md`,
+      `${name}: agents/openai.yaml names a model, move it to beast-mode`,
     );
   }
 
@@ -264,7 +264,7 @@ if (usesMatch === null) {
   }
 }
 
-for (const file of ['README.md', 'BASE.md', 'AGENTS.md']) {
+for (const file of ['README.md', 'AGENTS.md']) {
   checkNamedSkills(file, read(join(root, file)));
 }
 

@@ -2,15 +2,18 @@
 
 These are the agent skills I use for my daily work.
 
+Start with `/beast-mode`. It is the main entry point: it loads the shared base rules (including models by role), sizes your task silently, grills your plan with `grill-me-royale` and runs `go-all-in` once you confirm the spec.
+
 ## Skills
 
 ### User Invoked
 
 Only you can start these by typing their name. The agent never fires them on its own.
 
-| Skill             | Say                | What it does                                                                          |
-| ----------------- | ------------------ | ------------------------------------------------------------------------------------- |
-| `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain. |
+| Skill             | Say                | What it does                                                                                                       |
+| ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan and ships it once you confirm it. |
+| `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                              |
 
 ### Model Invoked
 
@@ -18,7 +21,7 @@ The agent loads these when the task matches. You can also call them by name.
 
 | Skill            | Fires when                                                    | What it does                                                                                                  |
 | ---------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| `go-all-in`      | you say 'go all in'                                           | Works on your tasks until the PR is ready to merge: commits, reviews, proves it and satisfies CI.             |
+| `go-all-in`      | you say 'go all in'                                           | Works on your tasks through commits, reviews, proof and CI, then merges and deploys on a clean run.           |
 | `prove-it`       | you say "prove it" or a change needs proof                    | Proves a change on the running app with an independent agent, and builds the setup when it is missing.        |
 | `root-cause`     | you say "find the root cause" or a bug's cause is unknown     | Finds the root cause of a bug with evidence from the running code, then fixes it.                             |
 | `never-again`    | you say "never again" or a mistake came up twice              | Turns a repeated mistake into a design change, a type, a lint rule or a test.                                 |
@@ -34,6 +37,7 @@ The agent loads these when the task matches. You can also call them by name.
 
 Some skills call others. Install the ones they need too:
 
+- `beast-mode` uses `grill-me-royale` and `go-all-in`.
 - `go-all-in` uses `consolidate`, `prove-it`, `easy-fix`, `pr-it-ty` and `satisfy-ci`.
 - `slopstop` uses `prove-it`.
 - `root-cause` uses `easy-fix`.
@@ -45,11 +49,6 @@ Some skills call others. Install the ones they need too:
 
 `go-all-in`, `consolidate` and `satisfy-ci` end with the causes that came up twice, so you can run `never-again` on them.
 
-## Base Rules
-
-[`BASE.md`](BASE.md) holds the rules that apply to every task: how to back a claim, when to act, how to write replies and comments and which models to use by role.
-The skills expect it in every session, e.g. `consolidate` takes its review model from it.
-
 ## Get Them Now
 
 ```bash
@@ -58,27 +57,12 @@ cp -R skills/skills/* ~/.claude/skills/   # Claude Code
 cp -R skills/skills/* ~/.codex/skills/    # Codex
 ```
 
-Then install the base rules:
-
-```bash
-mkdir -p ~/.claude/rules
-cp skills/BASE.md ~/.claude/rules/mkrz.md   # Claude Code
-cp skills/BASE.md ~/.codex/mkrz.md          # Codex
-```
-
-Claude Code loads every file in `~/.claude/rules` on its own.
-Codex only loads `~/.codex/AGENTS.md`, so add this line to it:
-
-```md
-Read `~/.codex/mkrz.md` before your first reply in every session. It holds rules that apply to every task.
-```
-
-`npx skills@latest add mkrz/skills` installs the skills as well, but not the base rules.
+Or install all skills directly with `npx skills@latest add mkrz/skills`.
 
 ## Requirements
 
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`) for `satisfy-ci` and `go-all-in`.
-- Access to the models listed in [`BASE.md`](BASE.md) (or name your own) for role-based subagents and `consolidate`.
+- Access to the models listed in [`beast-mode`](skills/beast-mode/SKILL.md) (or name your own) for role-based subagents and `consolidate`.
 - `prove-it` and `slopstop` drive a UI with the `agent-browser` CLI from [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser).
 
 ## Changing a Skill

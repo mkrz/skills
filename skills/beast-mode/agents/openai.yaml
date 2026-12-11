@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Beast Mode'
+  short_description: 'Load base rules, size and grill a task, then go all in'
+policy:
+  allow_implicit_invocation: false

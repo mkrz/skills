@@ -21,7 +21,7 @@ const check = (change) => {
   const copy = mkdtempSync(join(tmpdir(), 'check skills '));
 
   try {
-    for (const entry of ['skills', 'scripts', 'README.md', 'BASE.md']) {
+    for (const entry of ['skills', 'scripts', 'README.md']) {
       cpSync(join(root, entry), join(copy, entry), { recursive: true });
     }
 
@@ -191,7 +191,7 @@ for (const [name, model] of [
   fails(
     `${name} in a skill`,
     append('skills/consolidate/SKILL.md', `Use ${model}.\n`),
-    /consolidate: names a model, move it to BASE.md/,
+    /consolidate: names a model, move it to beast-mode/,
   );
 
   fails(
@@ -201,6 +201,15 @@ for (const [name, model] of [
       `  default_prompt: 'Use ${model}'\n`,
     ),
     /consolidate: agents\/openai.yaml names a model/,
+  );
+
+  fails(
+    `${name} in beast-mode openai.yaml`,
+    append(
+      'skills/beast-mode/agents/openai.yaml',
+      `  default_prompt: 'Use ${model}'\n`,
+    ),
+    /beast-mode: agents\/openai.yaml names a model/,
   );
 }
 
@@ -318,5 +327,5 @@ passes('a skill uses section at the end of README', (copy) => {
   const file = join(copy, 'README.md');
   const text = readFileSync(file, 'utf8');
 
-  writeFileSync(file, `${text.slice(0, text.indexOf('\n## Base Rules'))}\n`);
+  writeFileSync(file, `${text.slice(0, text.indexOf('\n## Get Them Now'))}\n`);
 });

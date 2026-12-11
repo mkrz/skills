@@ -6,17 +6,20 @@ disable-model-invocation: true
 
 # Beast Mode
 
-Load the base rules below for the whole session, analyze the task, grill the plan until it is clear, then build and ship it once the user confirms.
+Load the base rules below for the whole session, analyze the task, grill the plan when anything is open, then build and ship it once the user confirms.
 
 ## Workflow
 
 Analyze the user's request and inspect the codebase as needed to judge its real scope and open questions.
-Silently rate how big and ambiguous the task is, then pick an even starting question count (at least 2) for `grill-me-royale` that is enough to reach full understanding.
-Pick a low count for small, clear tasks (e.g. 2 or 4) and a higher count for large or open-ended ones (e.g. 6, 8 or 10). If the user gave a count, use theirs.
-Never publish or mention the rating.
 
-Run the `grill-me-royale` skill starting at that question count.
-When `grill-me-royale` finishes, print the agreed spec and wait for user confirmation before acting.
+If the request is already completely clear and has no open questions, and the user did not give a question count, you may skip `grill-me-royale` and go straight to printing the spec of what you plan to do without asking questions.
+
+Otherwise, silently rate how big and ambiguous the task is, then pick an even starting question count (at least 2) for `grill-me-royale` that is enough to reach full understanding.
+Pick a low count for small tasks with few open questions (e.g. 2 or 4) and a higher count for large or open-ended ones (e.g. 6, 8 or 10). If the user gave a count, use theirs.
+Never publish or mention the rating.
+Run the `grill-me-royale` skill starting at that question count, then print the agreed spec when it finishes.
+
+Always present the spec and wait for user confirmation before acting. Never skip straight into `go-all-in`, even when you skip `grill-me-royale`.
 If the user asks for changes, update the spec and wait for confirmation again.
 
 Once the user confirms the spec, run the `go-all-in` skill.

@@ -2,7 +2,7 @@
 
 These are the agent skills I use for my daily work.
 
-Start with `/beast-mode`. It is the main entry point: it loads the shared base rules (including models by role), sizes your task silently, grills your plan with `grill-me-royale` and runs `go-all-in` once you confirm the spec.
+Start with `/beast-mode`. It is the main entry point: it loads the shared base rules (including models by role), sizes your task silently, grills your plan with `grill-me-royale` when anything is open and runs `go-all-in` once you confirm the spec.
 
 ## Skills
 
@@ -10,10 +10,10 @@ Start with `/beast-mode`. It is the main entry point: it loads the shared base r
 
 Only you can start these by typing their name. The agent never fires them on its own.
 
-| Skill             | Say                | What it does                                                                                                       |
-| ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan and ships it once you confirm it. |
-| `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                              |
+| Skill             | Say                | What it does                                                                                                                   |
+| ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan when needed and ships it once you confirm it. |
+| `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                                          |
 
 ### Model Invoked
 

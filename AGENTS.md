@@ -20,9 +20,9 @@ Write the way the other skills read: short plain sentences, the conclusion first
 
 ## Base Rules
 
-`BASE.md` is loaded in every session, so every line in it costs every task.
+Base rules live in `beast-mode`, so every line in them loads on every `/beast-mode` session.
 Only add a rule that applies to nearly every task.
-Models are named in `BASE.md` and nowhere else.
+Models are named in `beast-mode` and nowhere else.
 
 ## Checks
 
@@ -32,7 +32,7 @@ It checks the format, the house rules and `scripts/check-skills.mjs`, which fail
 - a skill's `name` is not its folder name
 - a skill has no description or no `agents/openai.yaml`
 - `disable-model-invocation` in the skill and `allow_implicit_invocation` in `agents/openai.yaml` disagree
-- a skill, its `agents/openai.yaml`, `README.md`, `BASE.md` or this file names a skill that doesn't exist. Every hyphenated name in backticks counts as a skill, unless it's listed in `notSkills` in the script
+- a skill, its `agents/openai.yaml`, `README.md` or this file names a skill that doesn't exist. Every hyphenated name in backticks counts as a skill, unless it's listed in `notSkills` in the script
 - the tables in `README.md` don't list every skill in `skills/` exactly once
 - the skill uses list in `README.md` doesn't match the skills named in each `SKILL.md`
-- a skill or its `agents/openai.yaml` names a model
+- a skill other than `beast-mode`, or any `agents/openai.yaml`, names a model

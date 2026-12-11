@@ -5,7 +5,7 @@ description: Use when the user explicitly says "go all in".
 
 # Go All In
 
-Work through the user's tasks on your own until the PR is ready to merge. Never merge or deploy unless the user asked for it.
+Work through the user's tasks on your own until the PR is merged and deployed.
 Always open a PR, even for a new app. If the repo has no remote, stop and ask where to push first.
 
 Commit each finished task or milestone with one concern per commit.
@@ -17,6 +17,7 @@ If it returns `NOT PROVEN`, fix the failures with the `easy-fix` skill and run `
 Create and push the PR using the `pr-it-ty` skill, then run the `satisfy-ci` skill.
 If `satisfy-ci` changes app behavior or UI (not just lint, types, tests or docs), run `prove-it` again on the touched flows. If that needs fixes, push them and run `satisfy-ci` once more; if that changes behavior or UI again, stop and tell the user what is left.
 
-Stop and tell the user what is left if any skill hits its limit or needs confirmation.
+Stop without merging or deploying and tell the user what is left if any skill hits its limit or leaves open issues, questions or topics that need user input.
+Otherwise, merge the PR automatically and deploy the change when the project has a deploy step, unless the user said not to.
 
 End with the PR status lines from `pr-it-ty`, which skills ran and every cause raised twice for the `never-again` skill.

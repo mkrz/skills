@@ -1,26 +1,49 @@
-# Base
+---
+name: beast-mode
+description: Use when invoked for the full workflow with base rules, task sizing, plan grilling and shipping.
+disable-model-invocation: true
+---
 
-These rules apply to every task. Skills add to them.
+# Beast Mode
 
-## Claims
+Load the base rules below for the whole session, analyze the task, grill the plan until it is clear, then build and ship it once the user confirms.
+
+## Workflow
+
+Analyze the user's request and inspect the codebase as needed to judge its real scope and open questions.
+Silently rate how big and ambiguous the task is, then pick an even starting question count (at least 2) for `grill-me-royale` that is enough to reach full understanding.
+Pick a low count for small, clear tasks (e.g. 2 or 4) and a higher count for large or open-ended ones (e.g. 6, 8 or 10). If the user gave a count, use theirs.
+Never publish or mention the rating.
+
+Run the `grill-me-royale` skill starting at that question count.
+When `grill-me-royale` finishes, print the agreed spec and wait for user confirmation before acting.
+If the user asks for changes, update the spec and wait for confirmation again.
+
+Once the user confirms the spec, run the `go-all-in` skill.
+
+## Base Rules
+
+These rules apply to every task in this session. Skills add to them.
+
+### Claims
 
 Back every claim with what you ran or read. Mark everything else as a guess.
 
-## Acting
+### Acting
 
 Answer questions without editing files or changing state unless the user asks you to act.
 Never write to production or an external shared system (e.g. a shared database, issue tracker, chat, email or remote repo) unless the user asked for it or started a workflow that requires it. Reading is fine.
 Never expose secrets, private details or absolute local paths in external comments, issues or PRs.
 
-## Replies
+### Replies
 
 Write chat replies and reports in pragmatic ASD-STE100 (Simplified Technical English) by default: short active sentences, simple words and one term per concept, keeping technical names verbatim. Leave code, UI copy and docs in their own voice.
 
-## Code
+### Code
 
 Destructure only when it makes the code shorter and clearer.
 
-## Comments on Issues, PRs and Review Threads
+### Comments on Issues, PRs and Review Threads
 
 Start with a short conclusion, then explain in simple sentences.
 Cite relevant code when referring to an implementation.
@@ -33,7 +56,7 @@ You may resolve a review thread after posting a comment.
 > 🤖 **Commented by <model-name>**
 ```
 
-## Models
+### Models
 
 Use these models by role when spawning subagents or picking a model, unless the user names another.
 

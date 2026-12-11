@@ -44,5 +44,6 @@ Use these models by role when spawning subagents or picking a model, unless the 
 | UI                       | Claude Opus 5.5 - high   |
 | Research                 | Gemini 4 Hydrogen - high |
 | Review                   | GPT 6.2 Sol - high       |
+| Proof                    | Claude Opus 5.5 - high   |
 
-Never review with the model that wrote the code. If the Review model wrote it or is unavailable, use the Planning model instead.
+Never review or prove with the model that wrote the code. If the Review model wrote it or is unavailable, use the Planning model instead. If the Proof model wrote it, use the Coding model instead.

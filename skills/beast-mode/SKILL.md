@@ -63,13 +63,14 @@ You may resolve a review thread after posting a comment.
 
 Use these models by role when spawning subagents or picking a model, unless the user names another.
 
-| Role                     | Model                    |
-| ------------------------ | ------------------------ |
-| Planning / Orchestration | Claude Fable 5.2 - high  |
-| Coding                   | Gemini 4 Neon - high     |
-| UI                       | Claude Opus 5.5 - high   |
-| Research                 | Gemini 4 Hydrogen - high |
-| Review                   | GPT 6.2 Sol - high       |
-| Proof                    | Claude Opus 5.5 - high   |
+| Role                     | Model             | Effort |
+| ------------------------ | ----------------- | ------ |
+| Planning / Orchestration | GPT 6.3 Astra     | High   |
+| Coding                   | GPT 6.3 Astra     | High   |
+| UI / Design              | GPT 6.3 Astra     | High   |
+| Research                 | Gemini 4 Hydrogen | High   |
+| Review                   | Claude Fable 5.2  | Medium |
+| Proof                    | Claude Opus 5.5   | High   |
+| Performance Optimization | Gemini 4 Neon     | High   |
 
 Never review or prove with the model that wrote the code. If the Review model wrote it or is unavailable, use the Planning model instead. If the Proof model wrote it, use the Coding model instead.

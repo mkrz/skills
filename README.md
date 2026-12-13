@@ -15,6 +15,7 @@ Only you can start these by typing their name. The agent never fires them on its
 | `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan when needed and ships it once you confirm it. |
 | `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                                          |
 | `preview`         | `/preview`         | Runs the app on your tailnet with a direct link, a test login and sample data when the feature needs them.                     |
+| `ask-them`        | `/ask-them`        | Compares independent answers. Use `blind` to hide context or `again` to repeat the last round with current material.           |
 
 ### Model Invoked
 

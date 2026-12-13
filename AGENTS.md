@@ -22,7 +22,7 @@ Write the way the other skills read: short plain sentences, the conclusion first
 
 Base rules live in `beast-mode`, so every line in them loads on every `/beast-mode` session.
 Only add a rule that applies to nearly every task.
-Models are named in `beast-mode` and nowhere else.
+Name models in `beast-mode` for shared roles and in the `ask-them` table for its independent panel.
 
 ## Checks
 
@@ -35,4 +35,4 @@ It checks the format, the house rules and `scripts/check-skills.mjs`, which fail
 - a skill, its `agents/openai.yaml`, `README.md` or this file names a skill that doesn't exist. Every hyphenated name in backticks counts as a skill, unless it's listed in `notSkills` in the script
 - the tables in `README.md` don't list every skill in `skills/` exactly once
 - the skill uses list in `README.md` doesn't match the skills named in each `SKILL.md`
-- a skill other than `beast-mode`, or any `agents/openai.yaml`, names a model
+- a skill names a model outside `beast-mode` or the `ask-them` panel table, or any `agents/openai.yaml` names a model

@@ -64,6 +64,13 @@ const backtickedSkills = (text) =>
 // A vendor followed by a version, e.g. "GPT 6.1 Sol" or "claude-fable-5-2".
 const modelName = /\b(gpt|claude|gemini|grok)(?:[ -][a-z]+){0,2}[ -]\d/i;
 
+// Only the Model column of the ask-them panel can name models outside beast-mode.
+const panelTable =
+  /^\| *Model *\| *Effort *\|\n\| *-+ *\| *-+ *\|(?:\n\|[^|\n]+\|[^|\n]+\|$)+/m;
+
+const withoutPanelModels = (text) =>
+  text.replace(panelTable, (table) => table.replace(/^\|[^|\n]+\|/gm, '||'));
+
 const checkNamedSkills = (label, text) => {
   for (const other of namedSkills(text)) {
     if (!names.includes(other)) {
@@ -114,7 +121,8 @@ for (const name of names) {
     ),
   );
 
-  if (name !== 'beast-mode' && modelName.test(text)) {
+  const modelText = name === 'ask-them' ? withoutPanelModels(text) : text;
+  if (name !== 'beast-mode' && modelName.test(modelText)) {
     errors.push(`${name}: names a model, move it to beast-mode`);
   }
 

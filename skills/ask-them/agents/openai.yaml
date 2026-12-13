@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Ask Them'
+  short_description: 'Compare independent answers from multiple models'
+policy:
+  allow_implicit_invocation: false

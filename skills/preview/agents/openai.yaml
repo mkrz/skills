@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Preview'
+  short_description: 'Run the app over Tailscale ready for hands-on testing'
+policy:
+  allow_implicit_invocation: false

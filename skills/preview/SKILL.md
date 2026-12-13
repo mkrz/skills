@@ -16,9 +16,9 @@ Keep the app and its services running after the session ends.
 
 ## Prepare the test
 
-Leave the action under test to the user.
-If sign-in is required, create a temporary test account with the correct role and workspace.
-Add realistic sample data. Skip any setup that would hide or bypass the action.
+Leave the action under test to the user. Skip setup that hides or bypasses it.
+For features that require sign-in, create a temporary test account with the correct role and workspace.
+Add realistic sample data.
 
 | User action            | Setup                                                                        |
 | ---------------------- | ---------------------------------------------------------------------------- |
@@ -28,17 +28,17 @@ Add realistic sample data. Skip any setup that would hide or bypass the action.
 
 ## Connect through Tailscale
 
-Check Tailscale Serve routes and ports. Use free ports.
+Check Tailscale Serve routes and choose free ports.
 Use `tailscale serve --bg --https=<port> http://127.0.0.1:<app-port>` for private HTTPS. Never use Funnel.
 Set the exact Tailscale origin, including the port, for the app, API and sign-in redirects.
 
 ## Check the preview
 
-Open each Tailscale link in a fresh browser session. Use the test account if required.
+Open each Tailscale link in a fresh browser session, using the test account if needed.
 Check the build, styles, fonts and feature data. Confirm the user can reach the action.
 
-Use separate test data if a check would change the user's starting state.
+Use separate test data for checks that change the user's starting state.
 If blocked, report the failure and any untested steps.
 
-Start your reply with the direct feature link, including the port. Include the test username and password if required.
+Lead with the direct feature URL (including the port) and any required test username and password.
 Describe the first action and any simulated data or services.

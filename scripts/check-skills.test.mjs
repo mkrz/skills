@@ -184,6 +184,27 @@ fails(
   /commit\/agents\/openai.yaml: names `writing-code`/,
 );
 
+fails(
+  'a model in ask-them prose outside the panel',
+  append('skills/ask-them/SKILL.md', 'Use Gemini 4 Neon.\n'),
+  /ask-them: names a model/,
+);
+
+fails(
+  'a model in the ask-them effort column',
+  edit('skills/ask-them/SKILL.md', '| High ', '| GPT 6.3 Astra '),
+  /ask-them: names a model/,
+);
+
+fails(
+  'a model table copied to another skill',
+  append(
+    'skills/commit/SKILL.md',
+    '\n| Model | Effort |\n| --- | --- |\n| Gemini 4 Neon | High |\n',
+  ),
+  /commit: names a model/,
+);
+
 for (const [name, model] of [
   ['a model name', 'Claude Fable 5.2 at high'],
   ['a model id', 'gpt-6.1-sol'],

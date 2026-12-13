@@ -1,39 +1,47 @@
 ---
 name: preview
-description: Use when the user invokes /preview to try the app or a feature themselves.
+description: Use when the user types /preview to test the app.
 disable-model-invocation: true
 ---
 
 # Preview
 
-Leave the app running on the user's tailnet with a direct link to the first step they want to test.
+Leave the app ready to test on the user's tailnet.
 
-Run the requested PR or branch. Otherwise use the current worktree including local edits.
-Use the repo's preview or test setup with an isolated database. Keep production and shared data untouched.
-Install dependencies, run migrations and start the services the feature needs. Sandbox external effects such as mail and payments.
+## Start the app
 
-## Prepare the starting state
+Run the requested PR or branch. Otherwise, use the current worktree including local edits.
+Use the repo's preview or test setup with a separate database.
+Never change production or shared data. Simulate external calls such as email and payments.
 
-Identify the action the user wants to take. Set up its prerequisites and leave that action to them.
-For a signed-in feature, create a disposable account with the right role and workspace.
-Seed realistic examples the user can interact with. Skip any setup that would bypass or hide the behavior under test.
+Install dependencies. Run migrations. Start all required services.
+Keep them running after the session ends.
 
-- To edit an issue, give them an editable issue and link to it.
-- To create the first issue, give them an empty project.
-- To test signup, leave the email unused and give them access to the test inbox if verification is required.
+## Prepare the test
 
-## Share and check
+Leave the action under test to the user.
+If sign-in is required, create a temporary test account with the correct role and workspace.
+Add realistic sample data. Skip any setup that would hide or bypass the action.
 
-Check existing listeners and Tailscale Serve routes. Use free ports and leave other services alone.
+| User action            | Setup                                                                        |
+| ---------------------- | ---------------------------------------------------------------------------- |
+| Edit an issue          | Link to an issue the test account can edit.                                  |
+| Create the first issue | Leave the project empty.                                                     |
+| Register an account    | Leave the email address unused. Provide a test inbox for email verification. |
+
+## Connect through Tailscale
+
+Check Tailscale Serve routes and ports. Use free ports. Leave other services alone.
 Use `tailscale serve --bg --https=<port> http://127.0.0.1:<app-port>` for private HTTPS. Never use Funnel.
-Configure the app, API and sign-in redirects for the exact tailnet origin including the port.
-Run the whole stack under a supervisor or detached from the session so it survives the turn.
+Set the exact Tailscale origin, including the port, for the app, API and sign-in redirects.
 
-Open each link in a fresh browser session through Tailscale. Sign in with the preview account when needed.
-Check that the intended build, styles, fonts and feature data load. Confirm the user can reach the action.
-Use separate disposable data for checks that would consume an invitation, complete onboarding or change the starting state.
-Fix setup failures and retry. If blocked, say what failed and what remains untested.
+## Check the preview
 
-Lead with the clickable feature URL including the port. Give the preview username and password when needed.
-Say what to try first and which data or services are simulated.
-Include how to stop just this preview.
+Open each Tailscale link in a fresh browser session. Sign in with the test account if required.
+Check that the requested build, styles, fonts and feature data load. Confirm the user can reach the action.
+Use separate test data if a check would change the user's starting state.
+
+Fix setup errors and try again. If blocked, report the failure and any untested steps.
+
+Start your reply with the direct feature link, including the port. Include the test username and password if required.
+Describe the first action and any simulated data or services. Explain how to stop only this preview.

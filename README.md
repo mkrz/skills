@@ -21,27 +21,31 @@ Only you can start these by typing their name. The agent never fires them on its
 
 The agent loads these when the task matches. You can also call them by name.
 
-| Skill            | Fires when                                                    | What it does                                                                                                  |
-| ---------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| `go-all-in`      | you say 'go all in'                                           | Works on your tasks through commits, reviews, proof and CI, then merges and deploys on a clean run.           |
-| `prove-it`       | you say "prove it" or a change needs proof                    | Proves a change on the running app with an independent agent, and builds the setup when it is missing.        |
-| `root-cause`     | you say "find the root cause" or a bug's cause is unknown     | Finds the root cause of a bug with evidence from the running code, then fixes it.                             |
-| `never-again`    | you say "never again" or a mistake came up twice              | Turns a repeated mistake into a design change, a type, a lint rule or a test.                                 |
-| `satisfy-ci`     | you want to satisfy the CI                                    | Verifies every bot comment and CI failure in a PR, fixes the real ones and dismisses the rest.                |
-| `consolidate`    | you say "consolidate it" or want a review                     | Reviews the changes in up to 3 rounds (5 for sensitive areas) and fixes the real findings in the main thread. |
-| `easy-fix`       | fixing findings from a review, bots or CI                     | Verifies the finding, then fixes its cause with the easiest correct change.                                   |
-| `commit`         | creating a commit                                             | Single line conventional commits that say why, or precisely what when the why is unknown.                     |
-| `pr-it-ty`       | working with PRs                                              | A conventional commit title and a description with the problem, solution, verification and risks.             |
-| `writing-issues` | writing an issue                                              | Describes the problem and the facts to watch out for, without proposing a fix.                                |
-| `suggest`        | you say "propose", "suggest", "challenge" or "improvements"   | Challenges your idea and proposes a better fit for your goal.                                                 |
-| `slopstop`       | building, changing or reviewing a UI                          | Keeps AI slop out of UI and has an independent agent verify every UI change.                                  |
-| `tanstack`       | writing, changing or reviewing TanStack Router and Query code | Ensures route queries preload through `loader` and `queryClient.ensureQueryData`.                             |
+| Skill              | Fires when                                                    | What it does                                                                                                  |
+| ------------------ | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `go-all-in`        | you say 'go all in'                                           | Works on your tasks through commits, reviews, proof and CI, then merges and deploys on a clean run.           |
+| `prove-it`         | you say "prove it" or a change needs proof                    | Proves a change on the running app with an independent agent, and builds the setup when it is missing.        |
+| `root-cause`       | you say "find the root cause" or a bug's cause is unknown     | Finds the root cause of a bug with evidence from the running code, then fixes it.                             |
+| `never-again`      | you say "never again" or a mistake came up twice              | Turns a repeated mistake into a design change, a type, a lint rule or a test.                                 |
+| `satisfy-ci`       | you want to satisfy the CI                                    | Verifies every bot comment and CI failure in a PR, fixes the real ones and dismisses the rest.                |
+| `consolidate`      | you say "consolidate it" or want a review                     | Reviews the changes in up to 3 rounds (5 for sensitive areas) and fixes the real findings in the main thread. |
+| `easy-fix`         | fixing findings from a review, bots or CI                     | Verifies the finding, then fixes its cause with the easiest correct change.                                   |
+| `commit`           | creating a commit                                             | Single line conventional commits that say why, or precisely what when the why is unknown.                     |
+| `pr-it-ty`         | working with PRs                                              | A conventional commit title and a description with the problem, solution, verification and risks.             |
+| `writing-issues`   | writing an issue                                              | Describes the problem and the facts to watch out for, without proposing a fix.                                |
+| `suggest`          | you say "propose", "suggest", "challenge" or "improvements"   | Challenges your idea and proposes a better fit for your goal.                                                 |
+| `product-design`   | designing, building, changing or reviewing product UI         | Organizes screens around the user's task and has an independent agent verify the flow.                        |
+| `marketing-design` | designing, building, changing or reviewing marketing sites    | Gives landing pages, pricing pages and campaigns a visual identity that fits the audience and offer.          |
+| `tanstack`         | writing, changing or reviewing TanStack Router and Query code | Ensures route queries preload through `loader` and `queryClient.ensureQueryData`.                             |
+
+I vendored [Anthropic's frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) as `marketing-design`. I condensed it for marketing sites and added guidance from _Refactoring UI_, advice on explaining the offer and verification with `prove-it`. The [Apache 2.0 license](skills/marketing-design/LICENSE.txt) still applies.
 
 Some skills call others. Install the ones they need too:
 
 - `beast-mode` uses `grill-me-royale` and `go-all-in`.
 - `go-all-in` uses `consolidate`, `prove-it`, `easy-fix`, `pr-it-ty` and `satisfy-ci`.
-- `slopstop` uses `prove-it`.
+- `product-design` uses `prove-it`.
+- `marketing-design` uses `prove-it`.
 - `root-cause` uses `easy-fix`.
 - `easy-fix` uses `root-cause`.
 - `consolidate` uses `easy-fix`.
@@ -66,7 +70,7 @@ Or install all skills directly with `npx skills@latest add mkrz/skills`.
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`) for `satisfy-ci` and `go-all-in`.
 - Access to the models listed in [`beast-mode`](skills/beast-mode/SKILL.md) (or name your own) for role-based subagents and `consolidate`.
 - `preview` needs [Tailscale Serve](https://tailscale.com/kb/1312/serve) on the host and a device on your tailnet to open the link.
-- `prove-it` and `slopstop` drive a UI with the `agent-browser` CLI from [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser).
+- `product-design` and `marketing-design` use `prove-it` to drive the UI with the `agent-browser` CLI from [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser).
 
 ## Changing a Skill
 

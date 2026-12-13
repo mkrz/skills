@@ -14,6 +14,7 @@ Only you can start these by typing their name. The agent never fires them on its
 | ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan when needed and ships it once you confirm it. |
 | `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                                          |
+| `preview`         | `/preview`         | Runs the app on your tailnet with a direct link, a test login and sample data when the feature needs them.                     |
 
 ### Model Invoked
 
@@ -63,6 +64,7 @@ Or install all skills directly with `npx skills@latest add mkrz/skills`.
 
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`) for `satisfy-ci` and `go-all-in`.
 - Access to the models listed in [`beast-mode`](skills/beast-mode/SKILL.md) (or name your own) for role-based subagents and `consolidate`.
+- `preview` needs [Tailscale Serve](https://tailscale.com/kb/1312/serve) on the host and a device on your tailnet to open the link.
 - `prove-it` and `slopstop` drive a UI with the `agent-browser` CLI from [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser).
 
 ## Changing a Skill

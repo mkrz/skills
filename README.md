@@ -33,14 +33,14 @@ The agent loads these when the task matches. You can also call them by name.
 | `pr-it-ty`       | working with PRs                                              | A conventional commit title and a description with the problem, solution, verification and risks.             |
 | `writing-issues` | writing an issue                                              | Describes the problem and the facts to watch out for, without proposing a fix.                                |
 | `suggest`        | you say "propose", "suggest", "challenge" or "improvements"   | Challenges your idea and proposes a better fit for your goal.                                                 |
-| `slopstop`       | designing, building, changing or reviewing a UI               | Designs around the user's task and has an independent agent verify every UI change.                           |
+| `product-design` | designing, building, changing or reviewing product UI         | Organizes screens around the user's task and has an independent agent verify the flow.                        |
 | `tanstack`       | writing, changing or reviewing TanStack Router and Query code | Ensures route queries preload through `loader` and `queryClient.ensureQueryData`.                             |
 
 Some skills call others. Install the ones they need too:
 
 - `beast-mode` uses `grill-me-royale` and `go-all-in`.
 - `go-all-in` uses `consolidate`, `prove-it`, `easy-fix`, `pr-it-ty` and `satisfy-ci`.
-- `slopstop` uses `prove-it`.
+- `product-design` uses `prove-it`.
 - `root-cause` uses `easy-fix`.
 - `easy-fix` uses `root-cause`.
 - `consolidate` uses `easy-fix`.
@@ -65,7 +65,7 @@ Or install all skills directly with `npx skills@latest add mkrz/skills`.
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`) for `satisfy-ci` and `go-all-in`.
 - Access to the models listed in [`beast-mode`](skills/beast-mode/SKILL.md) (or name your own) for role-based subagents and `consolidate`.
 - `preview` needs [Tailscale Serve](https://tailscale.com/kb/1312/serve) on the host and a device on your tailnet to open the link.
-- `prove-it` and `slopstop` drive a UI with the `agent-browser` CLI from [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser).
+- `product-design` uses `prove-it` to drive the UI with the `agent-browser` CLI from [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser).
 
 ## Changing a Skill
 

@@ -171,7 +171,10 @@ fails(
 
 fails(
   'a hyphenated name that is not in notSkills',
-  append('skills/slopstop/SKILL.md', 'Use `aria-label` on icon buttons.\n'),
+  append(
+    'skills/product-design/SKILL.md',
+    'Use `aria-label` on icon buttons.\n',
+  ),
   /add it to notSkills/,
 );
 
@@ -267,10 +270,10 @@ fails(
   'a duplicate skill bullet in the README uses list',
   edit(
     'README.md',
-    '- `slopstop` uses `prove-it`.',
-    '- `slopstop` uses `prove-it`.\n- `slopstop` uses `prove-it`.',
+    '- `product-design` uses `prove-it`.',
+    '- `product-design` uses `prove-it`.\n- `product-design` uses `prove-it`.',
   ),
-  /README.md: `slopstop` is listed more than once in the skill uses list/,
+  /README.md: `product-design` is listed more than once in the skill uses list/,
 );
 
 fails(
@@ -305,7 +308,7 @@ passes('skill names inside code fences and frontmatter are ignored', (copy) => {
   edit(
     'skills/commit/SKILL.md',
     'description: Read when creating a commit.',
-    'description: Read when creating a commit (not `slopstop`).',
+    'description: Read when creating a commit (not `product-design`).',
   )(copy);
   append(
     'skills/commit/SKILL.md',

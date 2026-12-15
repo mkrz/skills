@@ -291,8 +291,8 @@ fails(
   'a duplicate skill bullet in the README uses list',
   edit(
     'README.md',
-    '- `product-design` uses `prove-it`.',
-    '- `product-design` uses `prove-it`.\n- `product-design` uses `prove-it`.',
+    '- `product-design` uses `marketing-design` and `prove-it`.',
+    '- `product-design` uses `marketing-design` and `prove-it`.\n- `product-design` uses `marketing-design` and `prove-it`.',
   ),
   /README.md: `product-design` is listed more than once in the skill uses list/,
 );

@@ -1,192 +1,267 @@
 ---
 name: marketing-design
-description: Use when designing, building, changing or reviewing public marketing sites, landing pages, product feature pages, pricing and ticket pages, campaign or waitlist signup flows, event promotion pages and marketing copy, headings, labels or calls to action.
+description: Design, build or review public websites, landing pages, product and service pages, campaigns, event and ticket pages, public pricing, visitor signup and purchase flows, and their copy. Invoke only when explicitly requested.
+disable-model-invocation: true
 license: Complete terms in LICENSE.txt
 ---
 
 # Marketing Design
 
-Approach every new marketing page and redesign like the design lead at a studio hired because the client already turned down templated proposals. Visitors and stakeholders spot generic pages in seconds and tune them out. Make deliberate, opinionated decisions across palette, typography, layout, and copy that belong unmistakably to this client and offer, and take justified visual risk wherever the brief leaves room.
+Approach this as the design lead at a studio known for giving every client a distinct visual identity. This client has already turned down proposals that felt templated. Make deliberate choices about palette, typography, layout and copy that belong to this particular offer. Take a visual risk when the brief gives you a reason.
 
-## Start with the Offer and Scope
+Use this skill from the first visit through inquiry, signup, booking or purchase confirmation. A page selling a dashboard belongs here. The working dashboard, in-product onboarding and account management belong to `product-design`, even when the tool is public. On mixed pages, apply this skill to the marketing content. Use `product-design` only if the user explicitly requests it too.
 
-Pull the audience, the offer, and the primary action from the brief and real content before sketching a layout. Preserve every supplied fact, including dates, venues, schedules, deadlines, capacities, limits, and prices. Build what the brief asks for and leave out unrequested features. When a brief leaves the subject, audience, or primary job open, look to any known client context as a hint. Propose one concrete subject, audience, and main job, and ask for confirmation only when that choice changes the offer.
+## Ground your designs in the subject matter
 
-Let visual identity grow straight out of the subject's world, materials, setting, and everyday vernacular. A toy site for girls aged 8 to 11 lives in a completely different visual register from a product page for a financial analyst dashboard. The toy site earns tactile color, buoyant proportions, and playful display lettering, while the analyst page earns composed surfaces, disciplined tabular alignment, and quiet type. The same principle holds across unfamiliar domains. A neighborhood ceramic kiln cooperative calls for raw stoneware surfaces, clear cone-temperature schedules, and direct firing-slot booking. A mechanical watch repair studio calls for brushed metal neutrals, close-up movement photography, and transparent turnaround estimates. Work with the brief's real words from the first draft so hierarchy, column widths, and spacing fit the actual offer.
+Identify the subject, the audience and the page’s primary job. If the brief leaves the subject open, use what you know about the client as a hint, then propose one concrete subject, audience and job for the client to confirm before you design. Clarify missing facts that would change the offer or commitment.
 
-Keep scope tight on existing sites. Retain effective existing design, established visual brand patterns, working components, and familiar layout conventions, even when they differ from your personal defaults or resemble common styles. Inside the requested flow, fix harmful existing patterns that obscure the offer, skew plan or ticket comparisons, hide costs, or block the next step. Leave unrelated sections and older defects outside scope untouched, and report them separately. In design reviews, lead with visitor impact and the smallest effective fix.
+Look to the industry, materials, setting and everyday language of the subject for the page’s visual identity. A type foundry can let visitors set their names in a typeface. A concert series can show who’s playing on the one night they’re free. Let the specimen or the schedule shape the opening, the layout and the words on the first useful link.
 
-## Work in Two Passes
+Work with the real words, dates, locations, prices, limits and assets from the first sketch. Consider what someone arriving from an ad, a search result or a shared link already expects. Treat examples here as illustrations only.
 
-Split open new designs and full redesigns into two clear passes so visual direction gets tested before code locks it in.
+- **Don't.** Send someone who followed “Saturday pottery classes” to a studio homepage where they have to find the Saturday schedule again.
+- **Do.** Open the relevant classes with Saturday selected. Keep the date, location and booking conditions visible.
 
-### Pass One Sets Direction and Ends with the Lookalike Test
+On an existing site, preserve the brand, working navigation, components and familiar conventions. Keep focused edits small. Fix defects that obscure the offer or block the requested path. Report unrelated issues separately.
 
-Before writing markup, settle palette, typography, layout, alignment, and the brief-specific principles that make this page unique. On an open brief, a compact design plan is one fast way to work out those choices. Start with a focused palette (often four to six hex values for surfaces, ink, and accents as a practical starting point, adjusted to what the brief needs). Name the typefaces and the exact role each one plays. Write a one-sentence layout concept with explicit alignment guidance (left-aligned, centered, or justified with hyphenation), and sketch a rough ASCII wireframe to compare structural options quickly.
+- **Don't.** Redesign the homepage to add a workshop date or leave a stale price in a second booking link.
+- **Do.** Update the affected listings, details and booking path. Check that they agree.
 
-That compact sketch illustrates one working method and stays optional. Skip or adapt it whenever a brand guide or a tight brief already fixes the visual direction.
+## Design principles
 
-Here is one illustrative sketch for an open outdoor tidal-pool brief that includes a real supplied tide and lane-status feed. Adapt the method to each brief and leave this look behind.
+Write the copy as you design. A generic promise can make a carefully composed page feel interchangeable. When copy is missing, draft from the facts you have. Mark placeholders clearly in the working draft and keep invented claims out of even the first mockup.
+
+### Open with the subject
+
+Open the hero with the most characteristic thing in the subject’s world. Pick the form that shows it best. A headline can make a service clear in a sentence. A photograph can establish a venue. A live demo, an animation or a single interaction can show how a tool works. Keep the offer and the next step available while media loads.
+
+- **Don't.** Reach for a big number, a small label, supporting stats and a gradient accent when visitors need to see what the product makes.
+- **Do.** Show a real input and its output. Lead with a verified number only when it’s the evidence visitors came to see.
+
+### Let typography carry the personality
+
+Choose one or two type families for this brief. A single family can carry both display and body text. If you use two, make them clearly distinct and give each a job. Draw on _The Elements of Typographic Style_ for a clear type scale with deliberate weights, widths and spacing. Choose heading levels for the document outline and style them for their visual role.
+
+When type is the main visual, design with the letterforms themselves. A festival lineup might let the lengths of the artists’ names set the rhythm while the set times share an edge. Try the headline at its real width. Recheck size, weight and line breaks in the final font and in translation.
+
+Watch for the reflex to italicize, bold or recolor one word in every headline, set every label in all caps or add a label above every heading. Read the words aloud. What distinction should a reader hear?
+
+- **Don't.** Make “Unlimited” the only prominent word in “Unlimited projects on the Studio plan”.
+- **Do.** Keep the plan restriction in the same readable unit. Test the headline after it wraps.
+- **Don't.** Repeat “Features” above “Product features” on every section.
+- **Do.** Use a label when it distinguishes content, such as the conference track above a talk title.
+
+### Set prose and display type separately
+
+Default to fewer than 80 characters per line for sustained Latin-script prose. Try 45–75 first, even when a photograph spans the page. Some serifs can take a slightly longer line. Try a little more line height for serif body text than for a comparable sans. Check the actual face and how easily the eye finds the next line.
+
+Try more line height for small type and long lines. Tighten large multiline headings until they hold together without touching. Align mixed sizes on a common baseline when they form one line. Keep wrapped lines of one list item closer together than separate items.
+
+Align long passages to the start of the line in the reader’s language. Check fallback fonts, long translations and enlarged text. On phones, reduce oversized headings and wide section gaps before shrinking body text.
+
+- **Don't.** Force desktop line breaks onto a phone or shrink all the text to keep a headline on one line.
+- **Do.** Let the heading rewrap. Check that the offer, its qualifiers and the next step remain readable at narrow widths.
+
+### Make structure carry information
+
+Visual structure is information. Outlines, borders, dividers, labels and numbering tell people how things relate. Put information in the order visitors need it. A workshop’s date and prerequisites might matter before the instructor’s biography. A program can follow a timeline. A repair comparison can show the same detail at the same scale on either side. Check the sequence on a phone, where columns become a reading order.
+
+If the main subject gets lost, quiet competing navigation, repeated labels and secondary actions before making it bigger. Use spacing, weight, size and contrast together. A grayscale pass can reveal where color is doing all the work. If a category label outweighs the price, try shifting emphasis from its background to its lettering, then measure contrast again.
+
+- **Don't.** Split a process, a set of alternatives and a testimonial into three identical grids.
+- **Do.** Show actual steps in order, align alternatives for comparison and keep the quote with its speaker.
+- **Don't.** Stamp `01 / 02 / 03` on independent benefits as though visitors have to complete them in sequence.
+- **Do.** Reserve step numbers for an order that matters, such as selecting a date, choosing seats and reviewing the booking.
+
+### Let spacing explain relationships
+
+Where space defines a group, leave a larger gap around it than within it. Keep an event’s date and city with its title, a price with its unit and a condition with the offer it limits. Recheck the grouping with wrapped lines.
+
+Start with room to spare. Use a small spacing scale and compare the next smaller and larger gap in context. Try alignment, space or a change of surface before adding a divider. Keep boundaries that clarify ownership. If layers overlap, keep the relevant part of the subject visible and the foreground text legible.
+
+- **Don't.** Leave a venue halfway between two event titles when the schedule wraps.
+- **Do.** Keep each title, time, venue and booking action together as one listing. Check that a long title can grow without detaching its details.
+
+### Direct the crop
+
+Choose imagery that answers a question about the offer. Show scale, material, use or outcome where it matters. For software, crop to the relevant workflow while retaining enough context to identify the product. Label simulations and distinguish illustrative data from live results. Keep instructions, terms and actions available as text.
+
+Choose a focal point for each crop. Check the brightest and darkest areas that fall behind the lettering, especially where a wrapped headline reaches a new part of the photograph. Try a local overlay, lower the contrast of the image behind the type or move the text onto a stable surface. Measure the result again.
+
+Give informative images a useful text alternative. Use empty alt text for decoration and describe the action for functional images. Give controls without visible text an accessible name.
+
+- **Don't.** Shrink a dashboard until its labels disappear or crop the finished piece out of a workshop photograph on phones.
+- **Do.** Show a legible detail and a way to inspect the whole. Choose a narrow crop that still shows what the visitor is evaluating.
+- **Don't.** Approve a title over a dark wall on desktop when the phone crop puts the date over a bright window.
+- **Do.** Check the actual date and title on both crops. If the image can change unpredictably, give the text its own surface.
+
+### Give motion a purpose
+
+Use unprompted motion sparingly to direct attention. If the opening benefits from movement, compose one page-load sequence or one reveal. Let motion answer a visitor’s action when it helps them see what opened, expanded or changed.
+
+- **Don't.** Fade and slide every section into view or lift every card on hover by default.
+- **Do.** Let visitors move a divider to inspect a repair before and after. Provide buttons to switch views without dragging.
+
+Preserve access to the same information with reduced motion. Caption prerecorded speech and meaningful audio in video. For nonessential motion that starts automatically, runs alongside other content and lasts over five seconds, let visitors pause, stop or hide it. Give control over nonessential automatic updates alongside other content even when the interval is shorter.
+
+- **Don't.** Hide a deadline in a rotating slide or make someone watch an entire animation to reach the offer.
+- **Do.** Keep the deadline and action available independently. Offer playback controls and an equivalent way to inspect the content.
+
+## Plan, review against the brief, build, critique
+
+Work in two passes for new pages and redesigns. Follow the brief’s visual direction exactly, even when it matches one of the familiar patterns below. Use the freedom that remains to try something specific to this client.
+
+### First pass: choose a direction
+
+Before writing code, compare possible openings with the material you have. A repair studio could lead with a documented before-and-after, a diagnosis or the sequence of a repair. Pick the one that answers the visitor’s first real question. Make a short plan with a compact set of design tokens.
+
+- **Color.** Give the core palette as 4–6 named hex values with a role for each. Reuse an existing brand system when supplied.
+- **Type.** Name the typefaces, their roles and the type scale.
+- **Layout.** Describe each idea in one sentence and compare rough ASCII wireframes. Decide what lines up, what stays left-aligned or centered, and how the order changes on phones. Check word spacing and hyphenation if you justify prose.
+- **Principles.** Say what makes this page distinctive and which decision that helps a visitor make.
+
+A tidal pool with a supplied conditions feed could open like a poolside board. Swimmers can tell whether it’s worth the trip before they pick a session.
 
 ```text
-Saltwell Lido (outdoor tidal pool with a supplied live tide and lane feed)
-
-Palette
-  Tile White   #F7FAF9   open page canvas
-  Harbor Mist  #E6F0EF   schedule band and form surface
-  Deep Slate   #16262E   primary headlines and body ink
-  Channel Gray #4A606B   secondary copy, dates, and metadata
-  Pool Teal    #0D6E6E   primary actions and focus accents
-  Buoy Yellow  #E6B800   lane depth marker and active indicator
-
-Type
-  Display      Barlow Condensed (700) for water readouts and section titles
-  Body         Source Sans 3 (400, 600) for schedules, rates, and prose
-
-Principles
-  Lead with the supplied water temperature, tide time, and open lane count so swimmers judge conditions before booking.
-  Echo painted poolside boards with clean horizontal alignment and zero resort decoration.
-
-Layout (left-aligned poolside board and headings, right-aligned session times and rates, single-column stack on phones)
-  Saltwell Lido                         Sessions   Passes   Water
-  ===============================================================
-  [14 C Water, High Tide 17:40]         Swim Today's Tide
-  [4 of 6 Lap Lanes Open      ]         Fifty-meter tidal lanes open until dusk.
-  [Buoy Yellow Depth Bar      ]         [Book a Lane]   See Today's Hours
-  ---------------------------------------------------------------
-  Evening Sessions and Pass Tiers (aligned times, limits, and rates)
+Pool name and location                   Today's opening hours
+Water temperature    Tide time    Open lanes    Last updated
+Available sessions by time, lane type and price
+Choose a session                         Access and directions
 ```
 
-Before moving to code, check your plan against five cliché families that show up across generated pages regardless of subject.
+Review the plan against the brief. Check for five patterns that can make generated pages look interchangeable.
 
-1. An example palette pattern: a warm cream background near `#F4F1EA` paired with a high-contrast serif display headline and a terracotta or warm-clay accent near `#D97757`. That pairing has become an overused default across unrelated sites, so reach for it only when the subject or brand genuinely earns warm earth tones. Keep every color available when earned, and avoid reaching for this pairing by default.
-2. Another example palette pattern: a near-black background paired with a single vivid acid-green or vermilion accent.
-3. A broadsheet newspaper layout built from hairline rules, zero corner radius, and dense multi-column grids.
-4. The generic SaaS card kit. Every band gets sliced into uniform rounded boxes, and one corner radius sits on every element regardless of hierarchy. The same soft gray shadow (`rgba(0,0,0,.1)`) hangs under each card while decorative gradient washes fill empty space.
-5. Template chrome pasted across unrelated subjects. Watch for tracked-out all-caps eyebrow labels above every heading, metadata chains joined with middle dots (`A · B · C`), and labels built from an uppercase word followed by a spaced em dash and a short fragment. Watch as well for tinted near-black (`#0B0B0B` or `#111`) standing in automatically for rich dark ink, monospace type for tiny data labels, and a trailing right arrow (`→`) bolted onto buttons and links.
+1. Warm cream, a high-contrast display serif and a terracotta or clay accent.
+2. Near-black with a single acid-green or vermilion accent.
+3. A broadsheet of hairline rules, square corners and dense newspaper columns.
+4. Identical rounded cards for every kind of content, one radius, the same soft shadow and decorative gradient washes.
+5. Repeated details such as tracked all-caps labels above headings, `A · B · C` metadata, labels built from an uppercase word, a spaced em dash and a fragment, tinted near-black used by habit, monospace for tiny data labels and a trailing `→` on every link and button.
 
-None of those palette, layout, or visual styling traits is automatically wrong. A literary publisher can genuinely earn warm paper and serif display type. A precision hardware datasheet or laboratory instrument page can earn crisp hairline rules and monospace specifications. Whenever a brief or brand guide sets a visual direction for palette, layout, or typography, follow that visual guidance, even when it asks for one of these looks. Where the brief leaves an axis open, spend that freedom on the subject's own character. Good studio work balances proven craft with fresh exploration on every project.
+Any of these can serve the brief. Run the lookalike test before writing code. Sketch what you’d do for a neighboring business. Could you get there just by swapping the logo and headline? Keep useful conventions. Revise interchangeable choices, say what changed and why, then build from the revised plan.
 
-End pass one with the lookalike test before writing any code. Run a competing business or a neighboring industry through your plan by swapping only the logo and headline to check whether the design feels interchangeable. On the Saltwell Lido plan above, a coastal spa could plausibly share the teal-and-slate palette, yet the opening layout is driven by live water temperature, high-tide timing, open lap lanes, and a depth indicator specific to a tidal pool. Because tidal status drives the structure, a shared palette alone is no reason to redesign. Revise interchangeable choices only when the brief gives you a more specific direction.
+- **Don't.** Use the same opening photo, slogan and three benefit cards for a tidal pool and a spa just because both involve water.
+- **Do.** Let the supplied tide and lane information shape the pool page. If no feed exists, use the published timetable and identify it as a schedule.
 
-### Pass Two Builds, Inspects, and Critiques
+### Second pass: build and inspect
 
-Build from the revised direction and critique the live page against the brief. Inspect rendered screenshots as you iterate.
+Build with real content. Inspect the rendered page at wide, intermediate and narrow widths. Read just the headings, prices and actions, then the whole page. Both readings should agree about the offer.
 
-Structure CSS selector specificity with care while building layouts. Broad structural classes like `.section` and component classes like `.cta` easily collide in specificity and silently cancel out vertical padding or margin between bands. Give layout wrappers ownership of outer vertical rhythm between sections and give components ownership of their internal padding.
+Watch CSS specificity and source order. If `.section` and `.cta` both set padding on the same element, one can silently override the other. Let layout wrappers own the space between sections and components own their internal padding. Check computed styles when a gap changes unexpectedly.
 
-## Open Strong and Shape the Layout
+- **Don't.** Approve a layout where “Free” dominates the screen and “for the first week” disappears into a footer.
+- **Do.** Keep the duration with the claim and show the next charge beside the action.
 
-The hero sets a visitor's first judgment. Open with the single most characteristic thing from the subject's world in the format that demonstrates the offer with the least friction.
+### Keep the page usable as it loads
 
-- **Do** open with the defining artifact from the subject's world, whether a crisp headline, a commanding photograph, an animation, a live demo, or an interactive moment. Strong examples include a live typeface tester for a type foundry, headliners and dates for a concert series, or a supplied live conditions board for an outdoor pool.
-- **Don't** default to an oversized headline number with a tiny label, supporting stat tiles, and a decorative gradient accent. That stat-first treatment works well when a verified metric is genuinely the primary proof visitors came to inspect, and feels hollow whenever it delays showing the actual product or offer.
+Reserve space for photos, video, maps and booking embeds. Load the main opening image promptly. Check what happens before fonts arrive and when an external service is slow or blocked. Keep the offer and a real route forward usable wherever possible.
 
-Design hierarchy in grayscale thinking first, using spacing, size, weight, and contrast to separate primary ideas from supporting detail before adding decorative color. Start with generous white space and tighten intentionally where a compact comparison serves the visitor.
+- **Don't.** Let an arriving video push the booking button out from under a visitor’s finger.
+- **Do.** Reserve its aspect ratio before loading. Test the first interaction on a slow connection.
+- **Don't.** Put the only address inside an interactive map or leave a blank area when a scheduler fails.
+- **Do.** Show the address as text. Provide a retry or a verified alternate booking route.
 
-Build emphasis by dialing back competing noise before enlarging the main subject. If a headline, active navigation link, or primary button fails to stand out, quiet the elements competing beside it. Soften visually heavy solid icons next to regular text by giving them a lighter tone, because solid shapes cover more pixels than letter strokes and pull the eye away from words.
+## Restraint and self-critique
 
-Use fewer borders and keep repeated devices in check. Before wrapping every section or feature in a hairline box, try extra white space, a gentle background-surface shift, or a subtle vertically offset shadow that simulates overhead light. When elevation fits the brand, a two-part shadow (a softer wider drop paired with a tight, darker under-edge shadow that fades at higher elevation) feels cleaner than a heavy single blur. Watch for repeated devices such as identical rounded cards, pill tags, top accent bars, or divider rules showing up on every band out of habit. Repeating the same container across distinct topics turns varied information into wallpaper. Let each band's structure match the job its content performs.
+Spend your boldness in one place. Let one element be the memorable thing and keep its surroundings quiet. Make the palette work as a whole. Build in mobile layouts, readable contrast, visible keyboard focus and reduced motion from the start.
 
-Color discipline protects hierarchy across surfaces. On colored hero bands or tinted callouts, flat gray or low-opacity white turns muddy and washed out. Pick a lighter or darker shade in the same hue, rotating slightly toward a brighter neighbor like cyan or yellow when needed to hold contrast. For status pills or tags that threaten to steal attention from the main action, flip the contrast to dark colored ink on a soft tinted surface. Tinting pure grays slightly warm (toward yellow or orange) or cool (toward blue) unifies neutral surfaces with the brand, raising saturation slightly at the lightest and darkest stops so those shades stay crisp.
+Take screenshots as you build when the environment allows it. Look at the whole page from a distance. If every section has the same silhouette, try composing one around the actual material. Keep repetition where it helps people compare equivalent offers.
 
-Let proximity declare what belongs together without extra lines. Place headings noticeably closer to their own paragraphs than to the section above. Tuck contextual details like a conference date and city directly beneath the event title so they read as one unit. Leave wider gaps between bulleted list items (around twice the body font size) than the line spacing inside a wrapped item so multi-line lists stay scannable. When mixing font sizes on a single horizontal row, align them by their text baseline so the eye follows one clean anchor.
+Try Chanel’s mirror test before finishing. Remove one accessory and look again. If the offer is clearer and nothing useful went missing, leave it out. If you keep working notes, jot down what you tried and what you learned for the next pass.
 
-Visual structure carries information. Borders, outlines, rules, eyebrows, dividers, labels, and numbers exist to clarify relationships between pieces of content.
+## More on writing in design
 
-- **Do** use numbered indicators (`01`, `02`, `03`) when the content is a real sequence, such as a stepped onboarding workflow, a multi-day workshop agenda, or a repair timeline.
-- **Don't** stamp `01`, `02`, `03` onto unordered feature lists or benefit summaries to fabricate rhythm, because false sequence slows scanning and marks the page as generated.
+Words should make the page easier to understand and use. Give them the same care as spacing and color. Before writing a line, ask what the visitor needs to know here. Give each line one job.
 
-When a prose-heavy marketing page lacks photography or custom artwork, draw selectively on quiet finishing touches that fit the brief. Swapping plain bullet dots for purposeful icons (checkmarks, arrows, or a lock beside security guarantees) clarifies scannable lists. A narrow colored accent bar across the top of a page, card, or callout introduces brand color cleanly without clutter. Use these options selectively when the page genuinely benefits from extra visual structure, and skip them whenever typography and spacing already carry the section.
+Write from the visitor’s point of view. A ticket buyer wants to know when doors open. Call it “Doors open” even if the booking system calls it “Access window”. Describe what someone can do in plain language and explain unfamiliar terms where they affect the decision. Prefer specific details to clever slogans.
 
-## Typography and Reading Comfort
+Keep the tone conversational and suited to the audience. Default to active voice, plain verbs and sentence case. Follow established brand and language conventions. Preserve official names and cut filler.
 
-Typography carries most of a page's personality. One well-crafted family with a deep weight range can cover display and body cleanly, or two clearly distinct families can separate roles like editorial headlines and running prose. Skip pairing two near-twin families whose differences look accidental.
+Read headings, links and buttons in isolation. Name the outcome and carry the same verb through confirmation. Change it when the commitment changes.
 
-Pick typefaces deliberately for this brief and build a clear type scale grounded in classic typographic craft (as in _The Elements of Typographic Style_), setting intentional weights, widths, and spacing. When type anchors a hero or section opener, treat the lettering itself as an active visual centerpiece. Whenever you swap font families, recheck sizes, weights, and line breaks, because x-height, width, and bold weight differ sharply across families. A bold weight in one typeface often calls for semibold in another.
+- **Don't.** Make “Unlock your potential” the only description of a class.
+- **Do.** Name what attendees will make, who can attend and what they should bring, using the supplied details.
+- **Don't.** Repeat “Learn more” for unrelated destinations or promise instant access when an email check comes first.
+- **Do.** Use “See the syllabus” and “Check available dates”. After signup, say “Check your email to confirm” when that step is required.
+- **Don't.** Call the action “Submit” and its result “Record created”.
+- **Do.** Pair “Join the waitlist” with “You’ve joined the waitlist” once the signup is confirmed.
 
-Shape hierarchy with weight and tone alongside size so headlines stay composed and captions stay readable. Pair dark primary ink for headlines with a softer accessible tone for body copy and metadata, plus a lighter accessible tone for low-priority notes, sticking to roughly three text tones so contrast stays reliable. Light display weights can feel refined at large hero scale while heavier weights feel sturdy and direct. Weights around 400 are a solid starting example for body copy, so check legibility in the actual font and viewport and adjust as needed. Pick heading tags (`h1`, `h2`, `h3`) for semantic document structure and style them by visual importance.
+Give failures and empty states a next step. Explain what went wrong and how to fix it in the interface’s voice. Skip apologies and vague reassurance.
 
-Protect reading comfort at every viewport width. Treat the line lengths, ratios, and sizes below as flexible starting examples, and verify every choice against the actual font and viewport.
+- **Don't.** Respond to a failed signup with “Oops, something went wrong” or leave visitors with “Nothing here yet”.
+- **Do.** If the address lacks an @ sign, say “Include an @ in your email address”. If no dates match, keep the dates editable and offer “Clear dates”.
 
-- Start body prose around 45 to 75 characters per line (roughly 20 to 35 em, often staying under 80 characters where layout allows), checking measure against the actual typeface even when surrounding photographs, tables, or hero media span wider.
-- Give serif body text room for slightly longer lines when appropriate, and give serif prose slightly more line height than sans-serif prose.
-- Adjust line height inversely to font size and proportionally to line length. Give small body text generous line height (around 1.4 to 1.7 as a starting point) so the eye lands cleanly on the next line. Tighten line height on large multi-line headlines (closer to 1.0 to 1.2) so display titles hold together as one shape.
-- Scale large elements down faster than body copy on phones. Desktop ratios often break on narrow screens, for example when a 45px headline at 2.5 times 18px desktop body scales to an oversized 35px over 14px mobile copy. Step phone headlines down to a calmer scale that keeps display type clearly leading at 320px without breaking words across lines or overflowing, verified in the actual font and viewport, and tighten wide section gaps before shrinking body size.
-- Match alignment to reading length. Left-align prose longer than two or three lines, reserve center alignment for short headlines or brief blocks, and enable hyphenation whenever justifying text for a formal print tone. Right-align numbers in pricing or schedule tables so decimal places line up for fast comparison. Underline links inside body prose. Navigation bars and dense link lists can skip default underlines only when placement, weight, accessible contrast, and visible non-hover cues (alongside hover and focus states) make them clearly interactive.
+## Offers, pricing and forms
 
-Watch for two default typographic treatments that immediately mark a page as generated.
+### Match each claim to its proof
 
-- **Do** let a complete headline earn emphasis through sharp phrasing, scale, and breathing room, using selective weight, italic, or color emphasis inside a headline only when it clarifies a real distinction in meaning on either new or existing work.
-- **Don't** flip a single word or short phrase inside a headline to italic, bold, or an accent color purely as visual spice when no meaningful distinction calls for it.
-- **Do** let clear section headings introduce their own blocks.
-- **Don't** stack decorative eyebrow tags above every heading, where they add repetitive noise and push the real message down.
+Distinguish a feature you can demonstrate from an outcome you need data to establish. Keep the evidence and any condition that changes the meaning close to the claim. Preserve who was measured, what was compared and over what period. Check that the proof still applies to the advertised version or plan.
 
-## Offer Clarity, Pricing, and Forms
+Keep quotations faithful and attribution attached. Use customer names, logos and endorsements only as supplied for that purpose. If proof is missing, narrow the claim to what the material supports or leave it out. Flag missing evidence and drafted copy for review outside the public page.
 
-Explain who benefits, what they can do, and why it matters, answering one visitor question per section. When copy is missing from the brief, draft directly from the supplied facts and flag drafted lines for review.
+- **Don't.** Turn a recording of someone exporting a report into “Cut reporting time in half”.
+- **Do.** Show the export and its result. Make a time-saving claim only when a comparable measurement supports it.
+- **Don't.** Present one customer’s result as the typical outcome or fill an empty testimonial slot with a fictional quote.
+- **Do.** Attribute the specific result with its context. If there’s no customer evidence, show the work itself.
 
-Ground every benefit or performance claim in concrete evidence right beside it, such as a real workflow, a verified outcome, or a named customer example. When no proof or customer quotes are supplied, show the service workflow, who runs it if known, and the clear terms, and omit testimonials without inventing substitutes. Drop unsupported factual claims and flag missing proof. Do not invent statistics, figures, endorsements, testimonials, live metrics, or prices, even as temporary placeholders. Label interactive simulations clearly.
+### Make the price comparable
 
-- **Do** pair each benefit or performance claim with nearby supplied proof, such as a concrete workflow summary or a named quote from the brief. Style quotes visually apart from marketing copy with the speaker's name nearby (plus role or portrait when supplied). On a sans-serif page, setting a quote in an italic serif and turning the quotation mark into an oversized colored accent makes the shift in voice unmistakable.
-- **Don't** publish unverified performance promises, invented placeholder numbers, or anonymous quotes blended into body prose.
+Use the same units, periods and order of attributes across plans. In a price table, right-align amounts and align decimals where precision matters. When plans stack on a phone, try giving prices a shared edge alongside the tier names. Keep the billing period attached. Distinguish what’s included, what costs extra and what’s unavailable. Name the basis for any recommendation. “Most popular” needs actual selection data.
 
-Keep plan, pass, and ticket tier comparisons fair and effortless to scan. Give equivalent offers equal visual weight unless the brief supports recommending one option, and state any recommendation in plain words backed by the brief. Align prices, billing periods, registration or early-bird deadlines, usage limits, and extra costs directly beside the right action so visitors compare rows cleanly on desktop and narrow phones without hover tooltips. Highlight concrete differences between tiers and soften repetitive row labels so the differentiating values stand out. On narrow phones, placing each tier's price into one aligned column right beside its title and action saves height and makes scanning fast.
+Show currency, quantity, minimum purchase, mandatory fees and the amount due at the point of commitment. Explain what depends on a later choice. When someone changes a tier, quantity or billing period, update the displayed cost, limits and destination together. Keep the selection through the handoff.
 
-Rank actions by visitor importance and commitment, because an infrequent action can still be primary. Give the primary action the strongest visual emphasis, style secondary actions with an outline or softer fill, and use a real button styled quietly for minor in-page actions while keeping links for navigation. Preserve accessible contrast and a visible non-hover interactive cue on every button and link, including tertiary controls. Even a destructive or exit option stays secondary or tertiary on a marketing or pricing page, taking bold high-contrast treatment only inside its confirmation dialog. Update action wording as commitment rises across the funnel, such as "See Pricing" in a hero leading to "Subscribe" at checkout, or "Check Available Dates" leading to "Reserve a Spot".
+- **Don't.** Advertise “$12 a month” when the only purchase is a full year paid upfront.
+- **Do.** Show “$144 billed annually, equivalent to $12/month” beside the annual action. Check the same amount at checkout.
+- **Don't.** Promote a per-seat price while leaving a five-seat minimum or required fee to the last step.
+- **Do.** Show the minimum purchase and what it includes. Recalculate the total when the visitor changes the seat count.
+- **Don't.** Let a highlighted plan hide the fact that a lower tier includes the advertised feature.
+- **Do.** Keep equivalent facts aligned. Explain which requirement makes the suggested tier a fit.
 
-Build conversion and signup forms so they feel clear, inviting, and dependable.
+### Keep time and availability honest
 
-- Give every field a visible boundary and a linked, persistent label that stays visible while typing. Setting crisp white inputs against a subtle tinted band (or a gentle top-to-bottom shift into the form band) separates the form cleanly from surrounding copy whenever it suits the palette.
-- Size fields to match expected input length as a visual affordance, and keep stacked single-line fields compact with a comfortable tap height. Leave noticeably more vertical space below each field than between a label and its own input so visitors do not enter information into the wrong box.
-- Place the submit button beside a single-field signup when horizontal space fits, and stack it cleanly below on narrow screens so controls do not squish. Place submit below multi-field forms. Keep identical DOM, visual, and tab order at every width, including when stacked.
-- In forms you build or change, use native input types and run native validity checks before submitting, even alongside custom validation.
-- On validation failure, preserve the visitor's entered input and place specific actionable errors with clear fixes right beside each invalid field (such as "Enter a five-digit ZIP code."). Programmatically link every error message to its field with an invalid state, announce the error to assistive technology, and move focus to the first invalid input.
-- On success, bring the result into view near the trigger and announce outcomes to assistive technology. When focus and the result cannot both stay visible inside the viewport together, move focus to the result. Keep focus, revealed fields, errors, and results clear of sticky bars on desktop and narrow phones, and keep long or clipped dialog content reachable by scroll.
+For events, distinguish the event date, doors, start time, booking deadline and any early price cutoff. Include the venue or online format and the time zone when it affects attendance. Keep the selected date and ticket type visible through confirmation.
 
-## Copywriting and Casing
+Separate scheduled, live, stale and unavailable information. A failed availability check says nothing about how many places remain. Tie scarcity claims and countdowns to real inventory or deadlines. At expiry, update the message, offer and action together.
 
-Words appear in a design to make the offer easy to understand and act on. Treat copy as core design material with the same discipline you bring to spacing and color. Before writing any line, ask what the visitor needs to know here and the plainest way to help them act. Keep tone conversational, direct, and matched to brand and audience, with plain verbs, zero filler, and one clear job per element.
+- **Don't.** Restart an early price countdown on refresh or keep selling the expired offer through a sticky link.
+- **Do.** Use the supplied cutoff and time zone. Test both sides of the deadline, including an already open page.
+- **Don't.** Show “Sold out” when a date filter has no matches or a ticket service is unreachable.
+- **Do.** Keep filters editable for no matches, offer a retry for an outage and show a waitlist only if one exists.
 
-- **Do** write from the visitor's perspective in everyday terms, describing what something is and does clearly, such as "Manage Notifications" on a control or "manage notifications" in body copy. Specific, legible language serves new visitors far better than clever slogans.
-- **Don't** expose internal architecture jargon like "Webhook Config" or replace clear product descriptions with vague marketing hype.
-- **Do** use active voice that names the exact outcome ("Save Changes"). Carry one consistent verb through the whole flow so clicking "Publish" produces confirmation reading "Published" or "Your page was published." Consistent wording acts as signposting so visitors learn their way around.
-- **Don't** rely on generic labels like "Submit" or switch verbs between trigger and confirmation.
-- **Do** treat failure and empty states as clear next steps in the interface's matter-of-fact voice. Explain what failed and how to fix it ("Enter an email address with an @ symbol, like name@company.com."). When active filters return no matches ("No workshops match your dates."), keep the date controls visible so visitors can adjust them and offer clearing them (such as "Clear Dates" or "Browse All Workshops"). On a true first-use or no-inventory view (such as "No workshops are scheduled yet."), hide filters or tabs that do nothing yet and offer a real next step, offering "Join the Waitlist" only if a waitlist actually exists.
-- **Don't** write apologetic or vague error notices ("Oops, sorry! Something went wrong.") or leave empty screens as dead ends ("Nothing here yet.").
+### Name the commitment
 
-Apply English Title Case to every new or reworded English heading, subheading, label (including field, metadata, and navigation labels), button, and standalone action link, even when it sits beside unchanged text using another casing convention such as sentence case, lowercase, or all caps. Leave untouched existing text alone. Keep body sentences, descriptions, hints, placeholders, and error messages in sentence case.
+Rank actions by the decision visitors are ready to make. Give the next step visual priority through position, space or contrast. Keep supporting actions recognizable. Treat equivalent choices equally unless the brief gives a reason to recommend one. Use links for destinations and buttons for operations.
 
-Capitalize the first and last words of every Title Case string. Lowercase articles, coordinating conjunctions, prepositions, and infinitive markers between them ("Request a Place", "What to Bring", "Join the Waitlist"). Capitalize all other words, including verb particles ("Sign Up for Updates"). Preserve official spellings, proper names, acronyms, and identifiers. Write exact casing directly in the source text and avoid all-caps labels or CSS text transforms, because uniform letter heights flatten word shapes and slow scanning.
+For long pages, give visitors a direct route to the relevant section. Keep the destination heading clear of sticky navigation. Check that repeated actions preserve the offer and its conditions.
 
-## Images, Motion, and Restraint
+For trials, state the duration, whether a payment method is required, what happens at expiry and when charges begin. Keep optional choices separate from the requested action.
 
-Use final photography or clearly flagged placeholders, and preserve strong text contrast across every crop. Photographs often combine bright highlights and deep shadows that break legibility underneath headlines. Evening out the image dynamics fixes contrast reliably. Try a semi-transparent dark or light overlay, lower the image contrast while balancing brightness, or tint the photo with a single brand color. When you want to preserve more photographic contrast, pair a mild contrast reduction with a soft zero-offset text glow behind the type.
+- **Don't.** Give “Download venue map” and “Choose tickets” equal prominence throughout a ticket sale.
+- **Do.** Lead with ticket selection in the sales section. Put the map with the location and access details, where it can be the main action.
+- **Don't.** Label a sales inquiry “Start free trial” or a waitlist form “Reserve my seat”.
+- **Do.** Use “Request a demo” or “Join the waitlist”. Say what the visitor can expect next.
+- **Don't.** Send every ticket tier to the same unselected checkout or silently substitute another session.
+- **Do.** Carry the chosen tier and session forward. If availability changes, explain it and let the visitor choose again.
 
-Keep visual assets close to their intended scale. Crop product screenshots tightly to the featured workflow, capture them at narrower viewports, or simplify miniature UI details so app labels stay readable. Keep small 16 to 24px vector icons near their drawn size, seating them inside a tinted shape or badge when they need larger presence so strokes do not turn chunky. Place user-supplied or mixed-aspect photos inside fixed aspect containers with consistent crops, and add a subtle inner shadow or semi-transparent inner border when a photo's background blends into the page surface.
+### Ask only for what the next step needs
 
-Pair color cues with icons or text whenever communicating status, availability, or trends so visitors with color vision differences read the full meaning. Write informative alt text for meaningful images, leave alt text empty for purely decorative graphics, and give every icon button an accessible name. Expose interactive graphics as groups of named controls with their own semantics. Do not nest one interactive control inside another control or inside an image role, because nesting hides controls from screen readers.
+Explain what visitors will receive and how their information will be used. Keep required fields, limits and format instructions visible before entry. Use persistent linked labels, appropriate input types and autofill. Keep each label closer to its own field than to the previous input. Size short fields to suggest the expected entry. Stack a signup button when it crowds the field.
 
-Use motion with discipline and always honor reduced-motion preferences.
+Use native and service-specific validation. Preserve entries and selections where safe after errors. Mark invalid fields and link each correction to its field. Focus the first invalid input or a linked error summary. Show progress while submitting and prevent accidental repeats. Announce routine results without moving focus. Keep feedback and focus visible above sticky bars. If a timeout leaves a booking uncertain, check its status before offering another attempt.
 
-- **Do** concentrate unprompted motion into one cohesive, orchestrated moment, such as a single page-load sequence or one purposeful reveal, and welcome visitor-triggered motion (opening, expanding, confirming) whenever it clarifies what changed.
-- **Don't** attach fade-and-slide-up entrances to every section on scroll or identical lift transitions to every card on hover, which adds visual fatigue and signals a generated layout.
-
-Spend your boldness selectively so visual energy stays focused, while allowing equivalent options equal prominence when the brief puts them on equal footing. Keep surrounding elements quiet and disciplined, and cut any decoration that serves no goal in the brief. Meet the quality floor quietly without announcing it, delivering mobile responsiveness down to narrow phones, visible keyboard focus, reduced motion support, accessible contrast, and harmonious color palettes on every build. Before calling a page complete, apply Chanel's mirror test. Step back, view the finished page as a whole, and remove an accessory whenever something competes with the visitor's task or offer.
+- **Don't.** Require a phone number and employer to send an email newsletter without a reason tied to the service.
+- **Do.** Ask for the address needed to send it. Let visitors choose any additional contact separately.
+- **Don't.** Clear a chosen session when an address is invalid or announce a booking before it’s confirmed.
+- **Do.** Keep the session, explain how to fix the address and distinguish a request received from a confirmed place.
 
 ## Verify
 
-Verify UI changes with `prove-it`. Scope testing to the changed task using checks relevant to that change. Fail proof for defects introduced by the change, older defects that block the changed task, or unsupported factual claims, and report unrelated defects separately without failing proof. Judge generic choices against the brief and treat personal taste as advice.
+Verify the changed path on the running page with `prove-it` when available. Use a test environment for submissions, bookings and payments. Check the parts that apply to the brief.
 
-Confirm these items on the running app.
+- **First impression.** Identify the offer, audience, key condition and next action from the rendered page. Compare with the brief. Distinguish your own inspection from feedback by someone seeing the page for the first time.
+- **Facts.** Trace claims, quotes, prices, dates and availability back to supplied material. Include repeated links, mobile layouts and checkout. Flag unsupported claims before release.
+- **Commitment.** Follow the relevant paths from entry to confirmation. Switch tiers, change quantity, go back and test invalid, unavailable and successful states. Confirm selection, total and outcome at each step.
+- **Layout.** Inspect desktop, intermediate widths and 320 CSS pixels wide. Check text resized to 200% separately. Verify wrapping, inline links, image crops, sticky bars, anchor destinations and slow-loading media.
+- **Interaction.** Use keyboard and touch. Check visible focus, meaningful tab order, Enter submission, error associations and announced outcomes. Make links recognizable without hover. Inspect names, roles and states in the accessibility tree. Include visible labels in accessible names. Keep independent controls separate. In a modal, contain focus, support Escape, allow scrolling and restore focus on close.
+- **Accessibility.** Apply WCAG 2.2 AA criteria and exceptions. Check text contrast of 4.5:1 for ordinary text and 3:1 for large text, starting at 18 pt regular or 14 pt bold. Check required control, state and graphic cues at 3:1 against adjacent colors. Check pointer targets against 24 × 24 CSS pixels or a valid exception. Verify that color alone carries no essential meaning.
 
-- Have the verifier name the offer and primary action from the rendered page, exercise that action, and confirm outcomes match labels. On plan, pass, or ticket tiers, exercise each relevant path to confirm aligned prices, billing periods, deadlines, limits, extra costs, and outcomes.
-- Verify factual claims on the rendered page, including prices, deadlines, and quotes, against supplied sources, failing proof for any unsupported factual claim.
-- Test keyboard navigation on both desktop and a narrow phone viewport (such as 320 by 640), including Enter submission where applicable plus invalid and success feedback.
-- Inspect every new or reworded English heading, subheading, field and navigation label, button, and standalone action link as rendered on desktop and phone for Title Case grammar and rendered casing.
-- Check stacked field heights and order, reading order, image crops, and save persistence across reload where applicable.
-- Confirm long or clipped dialog content scrolls into view, and that focus, revealed fields, errors, and confirmations stay inside the viewport and clear of sticky bars after activation, reflow, and scrolling settle.
-- Inspect accessible names, roles, states, DOM order, and programmatic error-to-field links in the DOM and accessibility tree, confirming controls are never nested.
-- Check WCAG 2.2 AA contrast and target sizes with browser tools or an available scanner.
-
-On `NOT PROVEN`, fix the issues and retry once. If proof still fails, stop and show the user.
+In reviews, lead with the visitor’s problem and the smallest useful fix. Distinguish a broken interaction from a design preference. A claim that something improves conversion needs measured results. Fix blockers in scope, retest and report anything still `NOT PROVEN`.

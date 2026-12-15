@@ -44,8 +44,8 @@ Some skills call others. Install the ones they need too:
 
 - `beast-mode` uses `grill-me-royale` and `go-all-in`.
 - `go-all-in` uses `consolidate`, `prove-it`, `easy-fix`, `pr-it-ty` and `satisfy-ci`.
-- `product-design` uses `prove-it`.
-- `marketing-design` uses `prove-it`.
+- `product-design` uses `marketing-design` and `prove-it`.
+- `marketing-design` uses `product-design` and `prove-it`.
 - `root-cause` uses `easy-fix`.
 - `easy-fix` uses `root-cause`.
 - `consolidate` uses `easy-fix`.

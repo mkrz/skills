@@ -9,7 +9,7 @@ const skillsDir = join(root, 'skills');
 const errors = [];
 
 // Hyphenated names in backticks that are not skills.
-const notSkills = ['agent-browser', 'disable-model-invocation'];
+const notSkills = ['agent-browser', 'aria-current', 'disable-model-invocation'];
 
 const names = readdirSync(skillsDir, { withFileTypes: true })
   .filter((entry) => entry.isDirectory())

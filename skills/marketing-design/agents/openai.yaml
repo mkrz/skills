@@ -1,3 +1,5 @@
 interface:
   display_name: 'Marketing Design'
-  short_description: 'Design and review marketing sites and landing pages'
+  short_description: 'Design public sites, landing pages and signup flows'
+policy:
+  allow_implicit_invocation: false

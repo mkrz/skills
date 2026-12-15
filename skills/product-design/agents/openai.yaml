@@ -1,3 +1,5 @@
 interface:
   display_name: 'Product Design'
-  short_description: 'Design and review product UI around user tasks'
+  short_description: 'Design apps, dashboards and in-product workflows'
+policy:
+  allow_implicit_invocation: false

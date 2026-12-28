@@ -28,12 +28,12 @@ Start these by name or as part of a workflow you choose. For example, `/go-all-i
 
 The agent loads these when the task matches. You can also call them by name.
 
-| Skill            | Fires when                                                  | What it does                                                                             |
-| ---------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| `commit`         | creating a commit                                           | Writes a single-line conventional commit that explains why or, if unknown, what changed. |
-| `pr-it-ty`       | opening a PR or pushing to one                              | Keeps the title and description in sync with the full diff.                              |
-| `writing-issues` | writing an issue                                            | Describes the problem and facts an implementer might miss, without proposing a fix.      |
-| `suggest`        | you say "propose", "suggest", "challenge" or "improvements" | Challenges your idea and proposes a better fit for your goal.                            |
+| Skill            | Fires when                                              | What it does                                                                             |
+| ---------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `commit`         | creating a commit                                       | Writes a single-line conventional commit that explains why or, if unknown, what changed. |
+| `pr-it-ty`       | opening a PR or pushing to one                          | Keeps the title and description in sync with the full diff.                              |
+| `writing-issues` | writing an issue                                        | Describes the problem and facts an implementer might miss, without proposing a fix.      |
+| `suggest`        | you ask for recommendations, alternatives or a critique | Weighs the tradeoffs and recommends what best fits your goal.                            |
 
 Some skills call others. Install the ones they need too:
 

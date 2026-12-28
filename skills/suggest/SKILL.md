@@ -1,11 +1,11 @@
 ---
 name: suggest
-description: Use when the user writes "propose", "suggest", "suggestion", "challenge" or "improvements" and wants ideas or a challenge.
+description: Use when the user asks for recommendations, alternatives or a critique of an idea.
 ---
 
 # Suggest
 
-Read how the user wants to move forward on the topic, then propose concrete improvements or a better fit for their goal.
+Recommend the option that best fits the user's goal. Explain the main tradeoff.
 
 If the user already proposed an idea, challenge it and offer either:
 

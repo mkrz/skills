@@ -1,6 +1,6 @@
 ---
 name: ask-them
-description: Use when the user types /ask-them to get independent opinions from multiple models.
+description: Use when the user requests /ask-them for independent opinions.
 disable-model-invocation: true
 ---
 
@@ -8,11 +8,11 @@ disable-model-invocation: true
 
 Ask each model below in parallel. Use a new subagent for each model.
 
-| Model            | Effort |
-| ---------------- | ------ |
-| GPT 6.3 Astra    | High   |
-| Claude Fable 5.2 | High   |
-| Gemini 4 Neon    | High   |
+| Model           | Effort |
+| --------------- | ------ |
+| GPT 6.3 Astra   | High   |
+| Claude Opus 5.6 | High   |
+| Gemini 4 Neon   | High   |
 
 Give each model the same question and relevant material. Do not include your opinion or answers from other models. Do not edit files.
 

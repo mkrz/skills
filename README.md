@@ -15,6 +15,7 @@ Only you can start these by typing their name. The agent never fires them on its
 | `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan when needed and ships it once you confirm it. |
 | `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                                          |
 | `root-cause`      | `/root-cause`      | Traces a bug to its cause, shows the evidence and verifies the fix when requested.                                             |
+| `quick-fix`       | `/quick-fix`       | Limits the fix to the specified bug or finding. Its rules apply only in the step that calls it.                                |
 | `preview`         | `/preview`         | Runs the app on your tailnet with a direct link, a test login and sample data when the feature needs them.                     |
 | `ask-them`        | `/ask-them`        | Compares independent answers. Use `blind` to hide context or `again` to repeat the last round with current material.           |
 
@@ -29,7 +30,6 @@ The agent loads these when the task matches. You can also call them by name.
 | `never-again`    | you say "never again" or a mistake came up twice            | Turns a repeated mistake into a design change, a type, a lint rule or a test.                                 |
 | `satisfy-ci`     | you want to satisfy the CI                                  | Verifies every bot comment and CI failure in a PR, fixes the real ones and dismisses the rest.                |
 | `consolidate`    | you say "consolidate it" or want a review                   | Reviews the changes in up to 3 rounds (5 for sensitive areas) and fixes the real findings in the main thread. |
-| `easy-fix`       | fixing findings from a review, bots or CI                   | Verifies the finding, then fixes its cause with the easiest correct change.                                   |
 | `commit`         | creating a commit                                           | Single line conventional commits that say why, or precisely what when the why is unknown.                     |
 | `pr-it-ty`       | working with PRs                                            | A conventional commit title and a description with the problem, solution, verification and risks.             |
 | `writing-issues` | writing an issue                                            | Describes the problem and the facts to watch out for, without proposing a fix.                                |
@@ -38,10 +38,9 @@ The agent loads these when the task matches. You can also call them by name.
 Some skills call others. Install the ones they need too:
 
 - `beast-mode` uses `grill-me-royale` and `go-all-in`.
-- `go-all-in` uses `consolidate`, `prove-it`, `easy-fix`, `pr-it-ty` and `satisfy-ci`.
-- `easy-fix` uses `root-cause`.
-- `consolidate` uses `easy-fix`.
-- `satisfy-ci` uses `easy-fix`.
+- `go-all-in` uses `consolidate`, `prove-it`, `quick-fix`, `pr-it-ty` and `satisfy-ci`.
+- `consolidate` uses `quick-fix`.
+- `satisfy-ci` uses `quick-fix`.
 - `pr-it-ty` uses `commit` and reports results from `prove-it`.
 - `grill-me-royale` adds suggestion questions when you use `suggest` between rounds.
 

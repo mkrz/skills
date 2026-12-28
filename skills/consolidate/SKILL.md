@@ -27,7 +27,7 @@ Ask the reviewer for:
 
 Check every finding yourself. Reject nits, unneeded tests and out-of-scope findings with a short reason.
 
-Load and follow the `easy-fix` skill before editing. Fix valid blockers and commit the fixes. Put other pre-existing findings on a follow-up list, and add them and lasting rejections to settled decisions.
+Load and follow [`quick-fix`](../quick-fix/SKILL.md) before editing. Fix valid blockers and commit the fixes. Put other pre-existing findings on a follow-up list, and add them and lasting rejections to settled decisions.
 
 For the next round, send the same brief plus the fix diff and a one-line status for each prior finding. Tell the reviewer to check only the fixes, any regressions in touched code, and known causes across the diff.
 

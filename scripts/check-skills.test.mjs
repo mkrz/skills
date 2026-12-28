@@ -129,8 +129,8 @@ for (const [name, value] of [
 
 fails(
   'a missing openai.yaml',
-  (copy) => rmSync(join(copy, 'skills/easy-fix/agents/openai.yaml')),
-  /easy-fix: agents\/openai.yaml is missing/,
+  (copy) => rmSync(join(copy, 'skills/quick-fix/agents/openai.yaml')),
+  /quick-fix: agents\/openai.yaml is missing/,
 );
 
 fails(
@@ -278,8 +278,8 @@ fails(
   'a README uses entry not named in SKILL.md',
   edit(
     'README.md',
-    '- `consolidate` uses `easy-fix`.',
-    '- `consolidate` uses `easy-fix` and `prove-it`.',
+    '- `consolidate` uses `quick-fix`.',
+    '- `consolidate` uses `quick-fix` and `prove-it`.',
   ),
   /README.md: `consolidate` lists `prove-it` in the skill uses list, but consolidate\/SKILL.md does not name it/,
 );
@@ -289,7 +289,7 @@ fails(
   edit(
     'README.md',
     '- `satisfy-ci` ',
-    '- `satisfy-ci` uses `easy-fix`.\n- `satisfy-ci` ',
+    '- `satisfy-ci` uses `quick-fix`.\n- `satisfy-ci` ',
   ),
   /README.md: `satisfy-ci` is listed more than once in the skill uses list/,
 );

@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Quick Fix'
+  short_description: 'Make the smallest correct fix for the specified bug or finding'
+policy:
+  allow_implicit_invocation: false

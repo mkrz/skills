@@ -1,3 +1,5 @@
 interface:
   display_name: 'Never Again'
-  short_description: 'Turn a repeated mistake into a check that makes it impossible'
+  short_description: 'Propose a way to prevent a repeated mistake and wait for approval'
+policy:
+  allow_implicit_invocation: false

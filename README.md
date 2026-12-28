@@ -20,6 +20,7 @@ Start these by name or as part of a workflow you choose. For example, `/go-all-i
 | `satisfy-ci`      | `/satisfy-ci`      | Fixes CI failures, pushes changes, replies to bot reviews and resolves threads.                                      |
 | `root-cause`      | `/root-cause`      | Traces a bug to its cause, shows the evidence and verifies the fix when requested.                                   |
 | `quick-fix`       | `/quick-fix`       | Limits the fix to the specified bug or finding. Its rules apply only in the step that calls it.                      |
+| `never-again`     | `/never-again`     | Proposes a way to prevent a repeated mistake and waits for your approval before changing anything.                   |
 | `preview`         | `/preview`         | Runs the app on your tailnet with a direct link, a test login and sample data when needed.                           |
 | `ask-them`        | `/ask-them`        | Compares independent answers. Use `blind` to hide context or `again` to repeat the last round with current material. |
 
@@ -29,7 +30,6 @@ The agent loads these when the task matches. You can also call them by name.
 
 | Skill            | Fires when                                                  | What it does                                                                             |
 | ---------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| `never-again`    | you say "never again" or a mistake came up twice            | Turns a repeated mistake into a design change, a type, a lint rule or a test.            |
 | `commit`         | creating a commit                                           | Writes a single-line conventional commit that explains why or, if unknown, what changed. |
 | `pr-it-ty`       | opening a PR or pushing to one                              | Keeps the title and description in sync with the full diff.                              |
 | `writing-issues` | writing an issue                                            | Describes the problem and facts an implementer might miss, without proposing a fix.      |

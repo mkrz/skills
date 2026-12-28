@@ -1,13 +1,12 @@
 ---
 name: never-again
-description: Use when the user says "never again", or when the same mistake happened a second time and you can name both times.
+description: Use when the user requests /never-again for a repeated mistake.
+disable-model-invocation: true
 ---
 
 # Never Again
 
-Turn a repeated mistake into a check, not another prose rule.
-
-Name both times the mistake happened (e.g. a commit, review finding, settled decision or user correction). If you cannot name two, stop and say so. The user saying "never again" counts as the second time.
+Name both times the mistake happened (e.g. a commit, review finding, settled decision or user correction). If you cannot name two, stop and say so.
 
 Propose the fix and wait for user confirmation before changing anything. Pick the first option in this order that works:
 

@@ -1,21 +1,21 @@
 ---
 name: root-cause
-description: Use when the user says "find the root cause" or reports a bug whose cause is unknown.
+description: Use when the user requests /root-cause to investigate a bug.
+disable-model-invocation: true
 ---
 
 # Root Cause
 
-Prove the cause from running code before you fix anything.
+Prove the cause before fixing the bug. On every exit, remove temporary logging and revert changes from failed attempts.
 
-Reproduce the bug first using the repo's app, CLI or test runner.
-If it does not reproduce, tighten the conditions or add logging. If it still does not reproduce, stop and tell the user what you tried. Never fix a bug you did not reproduce.
+Reproduce the failure with the app, CLI or test runner. If it does not reproduce, narrow the conditions or add temporary logging.
+Trace the failure back to the first incorrect state. Test each suspect against evidence that would differ if it were wrong.
 
-Only output from running code rules a suspect in or out (e.g. a log line, failing test or debugger value). Reading code only gives suspects.
-Trace the fault back to the first place the state went wrong, not where it showed up.
+If you cannot reproduce the failure, use other evidence such as a production trace. If the cause remains unproven, stop and report what you tried, the remaining suspects and the evidence you need.
 
-When a cheap local test path exists, write and run a failing regression test before fixing. Prefer a throwaway check (deleted after) over a brittle or mock-heavy test.
-Fix the proven cause using the `easy-fix` skill and include any regression test in the fix commit. Revert temporary logging and changes from ruled-out suspects.
+If the user asked only for a diagnosis, report the cause and evidence and stop.
+For a fix, write and run a failing regression test first when a stable local test is practical. Use a throwaway check if a permanent test would be brittle.
 
-If two fixes fail the reproduction, stop fixing and test the assumption both shared. If a third fix fails, stop and show the user the evidence.
+If two fixes fail, test the assumption they shared before trying another. If a third fix fails, stop and show the evidence.
 
-Report what broke, the proven cause, the before/after reproduction output and the fix.
+Rerun the original failing case after each fix. If you cannot, report the fix as unverified. Show the cause, the available before and after results and any remaining uncertainty.

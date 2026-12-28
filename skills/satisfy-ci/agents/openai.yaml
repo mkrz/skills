@@ -1,3 +1,5 @@
 interface:
   display_name: 'Satisfy CI'
-  short_description: 'Verify and react to every bot comment and CI failure in a PR'
+  short_description: 'Push CI fixes, reply to bot reviews and resolve threads'
+policy:
+  allow_implicit_invocation: false

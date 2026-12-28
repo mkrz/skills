@@ -1,11 +1,12 @@
 ---
 name: prove-it
-description: Proves a change on the running app with an independent subagent and evidence. Use when the user says "prove it", before a PR that changes behavior or UI, or when an implementation has no way to test itself.
+description: Use when the user requests /prove-it or /go-all-in calls for proof.
+disable-model-invocation: true
 ---
 
 # Prove It
 
-Prove the change on the running app, not by reading code or running unit tests.
+Have an independent agent verify the change on the running app. Code review and unit tests alone cannot prove it.
 Never weaken the proof or call a change proven without clear evidence.
 
 Use the repo's existing way to start and drive the app.

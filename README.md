@@ -2,38 +2,38 @@
 
 These are the agent skills I use for my daily work.
 
-Start with `/beast-mode`. It is the main entry point: it loads the shared base rules (including models by role), sizes your task silently, grills your plan with `grill-me-royale` when anything is open and runs `go-all-in` once you confirm the spec.
+Start with `/beast-mode` for the full workflow. It loads the shared rules, calls `grill-me-royale` for open questions and starts `go-all-in` once you confirm the spec.
 
 ## Skills
 
 ### User Invoked
 
-Only you can start these by typing their name. The agent never fires them on its own.
+Start these by name or as part of a workflow you choose. For example, `/go-all-in` includes `consolidate`, `prove-it` and `satisfy-ci`.
 
-| Skill             | Say                | What it does                                                                                                                   |
-| ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| `beast-mode`      | `/beast-mode`      | Main entry point: loads the base rules, sizes the task silently, grills the plan when needed and ships it once you confirm it. |
-| `grill-me-royale` | `/grill-me-royale` | Grills you about your plan in rounds that shrink until two finisher questions remain.                                          |
-| `root-cause`      | `/root-cause`      | Traces a bug to its cause, shows the evidence and verifies the fix when requested.                                             |
-| `quick-fix`       | `/quick-fix`       | Limits the fix to the specified bug or finding. Its rules apply only in the step that calls it.                                |
-| `preview`         | `/preview`         | Runs the app on your tailnet with a direct link, a test login and sample data when the feature needs them.                     |
-| `ask-them`        | `/ask-them`        | Compares independent answers. Use `blind` to hide context or `again` to repeat the last round with current material.           |
+| Skill             | Say                | What it does                                                                                                         |
+| ----------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| `beast-mode`      | `/beast-mode`      | Loads the base rules, clarifies the plan and waits for your approval before shipping.                                |
+| `grill-me-royale` | `/grill-me-royale` | Asks fewer questions each round until two final questions remain.                                                    |
+| `go-all-in`       | `/go-all-in`       | Implements the task, reviews and tests it, opens a PR, then merges and deploys when checks pass.                     |
+| `consolidate`     | `/consolidate`     | Runs independent reviews, fixes confirmed blockers and commits the fixes.                                            |
+| `prove-it`        | `/prove-it`        | Has an independent agent test the running app and show evidence. Builds a test setup if needed.                      |
+| `satisfy-ci`      | `/satisfy-ci`      | Fixes CI failures, pushes changes, replies to bot reviews and resolves threads.                                      |
+| `root-cause`      | `/root-cause`      | Traces a bug to its cause, shows the evidence and verifies the fix when requested.                                   |
+| `quick-fix`       | `/quick-fix`       | Limits the fix to the specified bug or finding. Its rules apply only in the step that calls it.                      |
+| `preview`         | `/preview`         | Runs the app on your tailnet with a direct link, a test login and sample data when needed.                           |
+| `ask-them`        | `/ask-them`        | Compares independent answers. Use `blind` to hide context or `again` to repeat the last round with current material. |
 
 ### Model Invoked
 
 The agent loads these when the task matches. You can also call them by name.
 
-| Skill            | Fires when                                                  | What it does                                                                                                  |
-| ---------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| `go-all-in`      | you say 'go all in'                                         | Works on your tasks through commits, reviews, proof and CI, then merges and deploys on a clean run.           |
-| `prove-it`       | you say "prove it" or a change needs proof                  | Proves a change on the running app with an independent agent, and builds the setup when it is missing.        |
-| `never-again`    | you say "never again" or a mistake came up twice            | Turns a repeated mistake into a design change, a type, a lint rule or a test.                                 |
-| `satisfy-ci`     | you want to satisfy the CI                                  | Verifies every bot comment and CI failure in a PR, fixes the real ones and dismisses the rest.                |
-| `consolidate`    | you say "consolidate it" or want a review                   | Reviews the changes in up to 3 rounds (5 for sensitive areas) and fixes the real findings in the main thread. |
-| `commit`         | creating a commit                                           | Single line conventional commits that say why, or precisely what when the why is unknown.                     |
-| `pr-it-ty`       | working with PRs                                            | A conventional commit title and a description with the problem, solution, verification and risks.             |
-| `writing-issues` | writing an issue                                            | Describes the problem and the facts to watch out for, without proposing a fix.                                |
-| `suggest`        | you say "propose", "suggest", "challenge" or "improvements" | Challenges your idea and proposes a better fit for your goal.                                                 |
+| Skill            | Fires when                                                  | What it does                                                                             |
+| ---------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `never-again`    | you say "never again" or a mistake came up twice            | Turns a repeated mistake into a design change, a type, a lint rule or a test.            |
+| `commit`         | creating a commit                                           | Writes a single-line conventional commit that explains why or, if unknown, what changed. |
+| `pr-it-ty`       | opening a PR or pushing to one                              | Keeps the title and description in sync with the full diff.                              |
+| `writing-issues` | writing an issue                                            | Describes the problem and facts an implementer might miss, without proposing a fix.      |
+| `suggest`        | you say "propose", "suggest", "challenge" or "improvements" | Challenges your idea and proposes a better fit for your goal.                            |
 
 Some skills call others. Install the ones they need too:
 

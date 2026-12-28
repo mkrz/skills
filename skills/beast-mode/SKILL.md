@@ -1,6 +1,6 @@
 ---
 name: beast-mode
-description: Use when the user invokes /beast-mode for the full workflow from planning through shipping.
+description: Use when the user requests /beast-mode for the full workflow from planning through shipping.
 disable-model-invocation: true
 ---
 
@@ -17,12 +17,12 @@ If the request is already completely clear and has no open questions, and the us
 Otherwise, silently rate how big and ambiguous the task is, then pick an even starting question count (at least 2) for `grill-me-royale` that is enough to reach full understanding.
 Pick a low count for small tasks with few open questions (e.g. 2 or 4) and a higher count for large or open-ended ones (e.g. 6, 8 or 10). If the user gave a count, use theirs.
 Never publish or mention the rating.
-Run the `grill-me-royale` skill starting at that question count, then print the agreed spec when it finishes.
+Follow [`grill-me-royale`](../grill-me-royale/SKILL.md) starting at that question count, then print the agreed spec when it finishes.
 
 Always present the spec and wait for user confirmation before acting. Never skip straight into `go-all-in`, even when you skip `grill-me-royale`.
 If the user asks for changes, update the spec and wait for confirmation again.
 
-Once the user confirms the spec, run the `go-all-in` skill.
+Once the user confirms the spec, follow [`go-all-in`](../go-all-in/SKILL.md).
 
 ## Base Rules
 

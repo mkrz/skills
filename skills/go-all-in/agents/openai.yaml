@@ -1,3 +1,5 @@
 interface:
   display_name: 'Go All-In'
-  short_description: 'Implement, verify, open a PR, satisfy CI, merge and deploy on a clean run'
+  short_description: 'Ship a task through review, CI, merge and deployment'
+policy:
+  allow_implicit_invocation: false

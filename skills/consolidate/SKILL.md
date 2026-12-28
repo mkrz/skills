@@ -1,11 +1,12 @@
 ---
 name: consolidate
-description: Code review by an independent subagent in a loop. Use when the user says "consolidate it" or wants the current changes reviewed.
+description: Use when the user requests /consolidate or /go-all-in calls for a review.
+disable-model-invocation: true
 ---
 
 # Consolidate
 
-Review the current changes with an independent subagent using the review model.
+Ask an independent subagent using the review model to review the current changes. Keep all edits in the main thread.
 Stop and ask if no review model is available, or if the branch has no diff against its base and no area to review is specified.
 
 ## Brief
@@ -27,7 +28,7 @@ Ask the reviewer for:
 
 Check every finding yourself. Reject nits, unneeded tests and out-of-scope findings with a short reason.
 
-Load and follow [`quick-fix`](../quick-fix/SKILL.md) before editing. Fix valid blockers and commit the fixes. Put other pre-existing findings on a follow-up list, and add them and lasting rejections to settled decisions.
+Follow [`quick-fix`](../quick-fix/SKILL.md) for verified blockers and commit the fixes. Put other pre-existing findings on a follow-up list, and add them and lasting rejections to settled decisions.
 
 For the next round, send the same brief plus the fix diff and a one-line status for each prior finding. Tell the reviewer to check only the fixes, any regressions in touched code, and known causes across the diff.
 

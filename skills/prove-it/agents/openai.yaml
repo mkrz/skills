@@ -1,3 +1,5 @@
 interface:
   display_name: 'Prove It'
-  short_description: 'Prove a change on the running app with an independent agent and evidence'
+  short_description: 'Have an independent agent test the running app and show evidence'
+policy:
+  allow_implicit_invocation: false

@@ -1,3 +1,5 @@
 interface:
   display_name: 'Consolidate'
-  short_description: 'Review rounds by a subagent with the findings fixed in the main thread'
+  short_description: 'Run independent reviews and commit fixes for blockers'
+policy:
+  allow_implicit_invocation: false

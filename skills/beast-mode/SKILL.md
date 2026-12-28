@@ -1,6 +1,6 @@
 ---
 name: beast-mode
-description: Use when invoked for the full workflow with base rules, task sizing, plan grilling and shipping.
+description: Use when the user invokes /beast-mode for the full workflow from planning through shipping.
 disable-model-invocation: true
 ---
 
@@ -63,14 +63,17 @@ You may resolve a review thread after posting a comment.
 
 Use these models by role when spawning subagents or picking a model, unless the user names another.
 
-| Role                     | Model             | Effort |
-| ------------------------ | ----------------- | ------ |
-| Planning / Orchestration | GPT 6.3 Astra     | High   |
-| Coding                   | GPT 6.3 Astra     | High   |
-| UI / Design              | GPT 6.3 Astra     | High   |
-| Research                 | Gemini 4 Hydrogen | High   |
-| Review                   | Claude Fable 5.2  | Medium |
-| Proof                    | Claude Opus 5.5   | High   |
-| Performance Optimization | Gemini 4 Neon     | High   |
+| Role                     | Model           | Effort |
+| ------------------------ | --------------- | ------ |
+| Planning / Orchestration | GPT 6.3 Astra   | High   |
+| Coding                   | Claude Opus 5.6 | High   |
+| UI / Design              | GPT 6.3 Astra   | High   |
+| Research                 | Gemini Helium   | High   |
+| Review                   | GPT 6.3 Astra   | High   |
+| Proof                    | Gemini 4 Neon   | High   |
+| Copywriting              | Gemini 4 Neon   | High   |
+| Performance Optimization | Claude Opus 5.6 | High   |
 
-Never review or prove with the model that wrote the code. If the Review model wrote it or is unavailable, use the Planning model instead. If the Proof model wrote it, use the Coding model instead.
+Escalate to xhigh for hard architecture decisions, complex implementations, performance bottlenecks or conflicting research findings.
+
+Never review or prove with the model that wrote the code. Skip unavailable models and the author when choosing a fallback.

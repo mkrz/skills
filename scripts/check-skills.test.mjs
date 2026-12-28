@@ -269,6 +269,18 @@ fails(
 );
 
 fails(
+  'a user-invoked skill listed as model invoked',
+  edit('README.md', '### User Invoked', '### Model Invoked'),
+  /README.md: `go-all-in` belongs under User Invoked/,
+);
+
+fails(
+  'a model-invoked skill listed as user invoked',
+  edit('README.md', '### Model Invoked', '### User Invoked'),
+  /README.md: `commit` belongs under Model Invoked/,
+);
+
+fails(
   'a skill reference missing from the README uses list',
   append('skills/commit/SKILL.md', 'Run the `prove-it` skill first.\n'),
   /README.md: list `prove-it` under `commit` in the skill uses list/,

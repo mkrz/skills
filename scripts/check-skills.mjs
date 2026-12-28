@@ -82,6 +82,7 @@ const checkNamedSkills = (label, text) => {
 };
 
 const actualUses = new Map();
+const expectedSection = new Map();
 
 for (const name of names) {
   const skillPath = join(skillsDir, name, 'SKILL.md');
@@ -158,6 +159,7 @@ for (const name of names) {
 
   const typedOnly = fields['disable-model-invocation'] === true;
   const implicitOff = yaml.policy?.allow_implicit_invocation === false;
+  expectedSection.set(name, typedOnly ? 'User Invoked' : 'Model Invoked');
 
   if (typedOnly !== implicitOff) {
     errors.push(
@@ -167,9 +169,23 @@ for (const name of names) {
 }
 
 const readme = read(join(root, 'README.md'));
-const listed = [...readme.matchAll(/^\| `([a-z][a-z0-9-]*)`\s*\|/gm)].map(
-  (match) => match[1],
-);
+const listed = [];
+let section;
+
+for (const line of readme.split('\n')) {
+  const heading = /^#{1,3} (.+)$/.exec(line);
+  if (heading) section = heading[1];
+
+  const row = /^\| `([a-z][a-z0-9-]*)`\s*\|/.exec(line);
+  if (!row) continue;
+
+  const name = row[1];
+  listed.push(name);
+  const expected = expectedSection.get(name);
+  if (expected && section !== expected) {
+    errors.push(`README.md: \`${name}\` belongs under ${expected}`);
+  }
+}
 
 for (const name of names) {
   const rows = listed.filter((row) => row === name).length;

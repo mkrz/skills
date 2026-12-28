@@ -33,6 +33,6 @@ It checks the format, the house rules and `scripts/check-skills.mjs`, which fail
 - a skill has no description or no `agents/openai.yaml`
 - `disable-model-invocation` in the skill and `allow_implicit_invocation` in `agents/openai.yaml` disagree
 - a skill, its `agents/openai.yaml`, `README.md` or this file names a skill that doesn't exist. Every hyphenated name in backticks counts as a skill, unless it's listed in `notSkills` in the script
-- the tables in `README.md` don't list every skill in `skills/` exactly once
+- the tables in `README.md` don't list every skill in `skills/` exactly once under the correct invocation heading
 - the skill uses list in `README.md` doesn't match the skills named in each `SKILL.md`
 - a skill names a model outside `beast-mode` or the `ask-them` panel table, or any `agents/openai.yaml` names a model

@@ -12,9 +12,10 @@ Have the app read only the files it needs at runtime.
 Before storing anything, ensure Git ignores `.enf/` and tracks no files in it.
 Add `/.enf/` to `.gitignore` if needed.
 
-List names only. Use `test -s .enf/NAME` to check for a nonempty file.
+List filenames only. Use file metadata to check whether each required file exists and is nonempty.
 Never inspect, print or log values or ask for them in chat.
 
 Never overwrite a secret. Use secure file delivery for missing values when available.
-Otherwise, create empty files (`0600`) in `.enf/` (`0700`) using an operation that fails if the file exists.
+Otherwise, create empty files using an operation that fails if the file already exists.
+Keep the directory and files private to the current user.
 Ask the user to fill the empty files locally.

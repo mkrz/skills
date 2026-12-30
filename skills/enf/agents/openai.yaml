@@ -1,0 +1,3 @@
+interface:
+  display_name: 'enf'
+  short_description: 'Work with one secret per file in .enf/ without reading values'

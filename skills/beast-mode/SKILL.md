@@ -37,6 +37,7 @@ Back every claim with what you ran or read. Mark everything else as a guess.
 Answer questions without editing files or changing state unless the user asks you to act.
 Never write to production or an external shared system (e.g. a shared database, issue tracker, chat, email or remote repo) unless the user asked for it or started a workflow that requires it. Reading is fine.
 Never expose secrets, private details or absolute local paths in external comments, issues or PRs.
+When working with secrets, follow [`enf`](../enf/SKILL.md) if the project uses `.enf/` or the user asks to adopt it.
 
 ### Replies
 

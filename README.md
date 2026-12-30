@@ -34,10 +34,11 @@ The agent loads these when the task matches. You can also call them by name.
 | `pr-it-ty`       | opening a PR or pushing to one                          | Keeps the title and description in sync with the full diff.                              |
 | `writing-issues` | writing an issue                                        | Describes the problem and facts an implementer might miss, without proposing a fix.      |
 | `suggest`        | you ask for recommendations, alternatives or a critique | Weighs the tradeoffs and recommends what best fits your goal.                            |
+| `enf`            | working with secrets in `.enf/` or asked to adopt it    | Checks for missing values without reading secrets.                                       |
 
 Some skills call others. Install the ones they need too:
 
-- `beast-mode` uses `grill-me-royale` and `go-all-in`.
+- `beast-mode` uses `grill-me-royale` and `go-all-in`. It calls `enf` for projects using or adopting `.enf/`.
 - `go-all-in` uses `consolidate`, `prove-it`, `quick-fix`, `pr-it-ty` and `satisfy-ci`.
 - `consolidate` uses `quick-fix`.
 - `satisfy-ci` uses `quick-fix`.

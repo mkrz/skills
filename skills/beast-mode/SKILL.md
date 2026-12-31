@@ -78,3 +78,5 @@ Use these models by role when spawning subagents or picking a model, unless the 
 Escalate to xhigh for hard architecture decisions, complex implementations, performance bottlenecks or conflicting research findings.
 
 Never review or prove with the model that wrote the code. Skip unavailable models and the author when choosing a fallback.
+
+If a review needs OpenAI's Daybreak access, for example because the cybersecurity filter stopped it, use GPT 6 Sol at high effort with Daybreak. Astra doesn't support Daybreak.
